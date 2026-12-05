@@ -1,0 +1,22 @@
+{
+  "baseline_original_commit": "7c3ac27",
+  "environment": "isolated temporary SQLite schema v8; Flutter test; no user profile accessed",
+  "fault": "BEFORE INSERT trigger on review_event raises ABORT",
+  "observed": {
+    "operation_threw": true,
+    "before_card_state": "new",
+    "after_card_state": "reviewing",
+    "review_event_count": 0,
+    "daily_task_state": "pending"
+  },
+  "conclusion": "Confirmed partial persistence in LearningService.studyWord after event write failure. No claim that production data has experienced this fault.",
+  "status": "Resolved in the follow-up: one shared transaction, normal regression in test/study_atomicity_test.dart. Original observed fault remains recorded as historical evidence.",
+  "resolution": {
+    "original_fix_commit": "dba4748",
+    "regression_file": "test/study_atomicity_test.dart",
+    "atomicity_cases_passed": 16,
+    "learning_suite_passed": 43,
+    "full_suite_passed": 237,
+    "schema_changed": false
+  }
+}

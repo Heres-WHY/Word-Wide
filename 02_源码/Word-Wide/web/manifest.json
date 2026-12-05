@@ -1,0 +1,35 @@
+{
+    "name": "Word Wide",
+    "short_name": "Word Wide",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#F3F4F7",
+    "theme_color": "#246CDD",
+    "description": "整理词库、阅读提词并安排每日复习。",
+    "orientation": "any",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+name: english_vocab
+description: 个人英语词汇学习软件 —— 可长期积累的个人英语词汇知识库
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.13.0 <4.0.0'
+  flutter: '>=3.47.9'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.3
+  sqflite_common_ffi: ^2.3.3
+  sqlite3_flutter_libs: ^0.5.24
+  path: ^1.9.0
+  path_provider: ^2.1.3
+  flutter_markdown: ^0.7.3
+  markdown: ^7.3.1
+  archive: ^3.6.1
+  crypto: ^3.0.3
+  intl: ^0.19.0
+  sqflite_common_ffi_web: ^1.2.0
+  file_picker: ^13.3.2
+  http: ^1.6.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/wordbooks/
+    - assets/dictionary/
+    - assets/branding/

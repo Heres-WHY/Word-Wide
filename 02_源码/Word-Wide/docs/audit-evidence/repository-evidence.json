@@ -1,0 +1,7236 @@
+{
+  "head": "7c3ac271fd085c0f14f7fbbec56859d9c3ea3dda",
+  "commits": 62,
+  "merges": "0",
+  "remotes": "",
+  "history": [
+    {
+      "sha": "a69ce20854a7bbc3bed14f049fdbe6d9d6c0ebb4",
+      "authored": "2026-11-03T16:39:06+08:00",
+      "committed": "2026-11-03T16:39:06+08:00",
+      "subject": "基线：Codex 交付的 P0 源码 + 架构文档（评估前快照）",
+      "files": [
+        {
+          "path": ".gitignore",
+          "added": 43,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "README.md",
+          "added": 42,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "analysis_options.yaml",
+          "added": 5,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/architecture.md",
+          "added": 196,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/main.dart",
+          "added": 10,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/app.dart",
+          "added": 30,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/ids.dart",
+          "added": 15,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/services.dart",
+          "added": 47,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/database.dart",
+          "added": 52,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/models.dart",
+          "added": 691,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/relation_repository.dart",
+          "added": 139,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/study_repository.dart",
+          "added": 77,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/word_repository.dart",
+          "added": 120,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/wordbook_repository.dart",
+          "added": 65,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/schema.dart",
+          "added": 225,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/domain/search/search_service.dart",
+          "added": 51,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/domain/sorting/sort_service.dart",
+          "added": 42,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/import_export/backup.dart",
+          "added": 65,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/import_export/markdown_exporter.dart",
+          "added": 183,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/import_export/wordbook_importer.dart",
+          "added": 156,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/daily_task.dart",
+          "added": 79,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/quiz.dart",
+          "added": 64,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/srs.dart",
+          "added": 121,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/stats.dart",
+          "added": 61,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/sync/sync_engine.dart",
+          "added": 173,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/sync/transports/directory_transport.dart",
+          "added": 39,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/sync/transports/sync_transport.dart",
+          "added": 14,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/home_screen.dart",
+          "added": 181,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/vocabulary_screen.dart",
+          "added": 83,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "pubspec.yaml",
+          "added": 29,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/daily_task_test.dart",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/importer_test.dart",
+          "added": 29,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/srs_test.dart",
+          "added": 30,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/stats_test.dart",
+          "added": 42,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/sync_test.dart",
+          "added": 56,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/test_db.dart",
+          "added": 17,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 3299
+    },
+    {
+      "sha": "2ee90863ff764b1068b883f2d629a37becf48f5b",
+      "authored": "2026-11-03T17:56:11+08:00",
+      "committed": "2026-11-03T17:56:11+08:00",
+      "subject": "P0 收尾：修复同步测试、接入网页端 SQLite、新增单词详情页与笔记编辑流程",
+      "files": [
+        {
+          "path": ".metadata",
+          "added": 30,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "analysis_options.yaml",
+          "added": 4,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/services.dart",
+          "added": 7,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/sync/sync_engine.dart",
+          "added": 1,
+          "deleted": 5,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/vocabulary_screen.dart",
+          "added": 6,
+          "deleted": 24,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 154,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "pubspec.lock",
+          "added": 594,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "pubspec.yaml",
+          "added": 1,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/note_flow_test.dart",
+          "added": 44,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/test_db.dart",
+          "added": 1,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "web/favicon.png",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        },
+        {
+          "path": "web/icons/Icon-192.png",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        },
+        {
+          "path": "web/icons/Icon-512.png",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        },
+        {
+          "path": "web/icons/Icon-maskable-192.png",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        },
+        {
+          "path": "web/icons/Icon-maskable-512.png",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        },
+        {
+          "path": "web/index.html",
+          "added": 46,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "web/manifest.json",
+          "added": 35,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "web/sqlite3.wasm",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        }
+      ],
+      "lines": 953
+    },
+    {
+      "sha": "7021a86aa16db6a92de0aa70d3994f6043f199ab",
+      "authored": "2026-11-03T19:15:28+08:00",
+      "committed": "2026-11-03T19:15:28+08:00",
+      "subject": "第二阶段：词汇管理（搜索/重命名/删除/释义增删改/笔记自动保存/标签）",
+      "files": [
+        {
+          "path": ".metadata",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "analysis_options.yaml",
+          "added": 1,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/word_repository.dart",
+          "added": 28,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/wordbook_repository.dart",
+          "added": 18,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/vocabulary_screen.dart",
+          "added": 63,
+          "deleted": 23,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 288,
+          "deleted": 29,
+          "binary": false
+        },
+        {
+          "path": "test/word_management_test.dart",
+          "added": 81,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "windows/.gitignore",
+          "added": 17,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "windows/CMakeLists.txt",
+          "added": 108,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "windows/flutter/CMakeLists.txt",
+          "added": 109,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "windows/flutter/generated_plugin_registrant.cc",
+          "added": 17,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "windows/flutter/generated_plugin_registrant.h",
+          "added": 15,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "windows/flutter/generated_plugins.cmake",
+          "added": 26,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "windows/runner/CMakeLists.txt",
+          "added": 40,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "windows/runner/Runner.rc",
+          "added": 121,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "windows/runner/flutter_window.cpp",
+          "added": 71,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "windows/runner/flutter_window.h",
+          "added": 33,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "windows/runner/main.cpp",
+          "added": 43,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "windows/runner/resource.h",
+          "added": 16,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "windows/runner/resources/app_icon.ico",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        },
+        {
+          "path": "windows/runner/runner.exe.manifest",
+          "added": 14,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "windows/runner/utils.cpp",
+          "added": 69,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "windows/runner/utils.h",
+          "added": 19,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "windows/runner/win32_window.cpp",
+          "added": 288,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "windows/runner/win32_window.h",
+          "added": 102,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 1641
+    },
+    {
+      "sha": "f3ce5a1e4c216f0166766f0836e6e84c4597f399",
+      "authored": "2026-11-03T19:24:02+08:00",
+      "committed": "2026-11-03T19:24:02+08:00",
+      "subject": "第三阶段：数据备份/恢复界面（JSON 备份、恢复、Markdown 导出）+ 备份往返测试",
+      "files": [
+        {
+          "path": "lib/src/app.dart",
+          "added": 2,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/services.dart",
+          "added": 8,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/data_screen.dart",
+          "added": 197,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/home_screen.dart",
+          "added": 5,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "pubspec.lock",
+          "added": 104,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "pubspec.yaml",
+          "added": 1,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/backup_test.dart",
+          "added": 35,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 352
+    },
+    {
+      "sha": "96556a8fe6b34ecfd794471bbf3fd13865dadf50",
+      "authored": "2026-11-03T19:37:14+08:00",
+      "committed": "2026-11-03T19:37:14+08:00",
+      "subject": "移除未使用的 flutter_tts 依赖（其 Windows 构建需 nuget，阻塞桌面版编译）",
+      "files": [
+        {
+          "path": "pubspec.lock",
+          "added": 0,
+          "deleted": 8,
+          "binary": false
+        },
+        {
+          "path": "pubspec.yaml",
+          "added": 0,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "windows/flutter/generated_plugin_registrant.cc",
+          "added": 0,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "windows/flutter/generated_plugins.cmake",
+          "added": 0,
+          "deleted": 1,
+          "binary": false
+        }
+      ],
+      "lines": 13
+    },
+    {
+      "sha": "d15317655d8c15bc5c579888aa26a8cc389ab941",
+      "authored": "2026-11-03T19:57:52+08:00",
+      "committed": "2026-11-03T19:57:52+08:00",
+      "subject": "第三阶段：所有写操作接入同步日志（单词/释义/笔记/标签/词书/学习记录）+ 同步集成测试",
+      "files": [
+        {
+          "path": "lib/src/core/services.dart",
+          "added": 21,
+          "deleted": 4,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/relation_repository.dart",
+          "added": 63,
+          "deleted": 20,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/study_repository.dart",
+          "added": 52,
+          "deleted": 13,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/word_repository.dart",
+          "added": 63,
+          "deleted": 17,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/wordbook_repository.dart",
+          "added": 24,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/sync/sync_engine.dart",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/sync_integration_test.dart",
+          "added": 120,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 423
+    },
+    {
+      "sha": "e5362a136e5a319e082cc092d6238391ce1a8935",
+      "authored": "2026-11-03T20:01:07+08:00",
+      "committed": "2026-11-03T20:01:07+08:00",
+      "subject": "第二阶段：词书与 Unit 分类（一个单词可属多个 Unit，支持原始/自定义顺序）",
+      "files": [
+        {
+          "path": "lib/src/app.dart",
+          "added": 2,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/wordbook_repository.dart",
+          "added": 42,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/home_screen.dart",
+          "added": 6,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 51,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/wordbooks_screen.dart",
+          "added": 329,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/wordbook_test.dart",
+          "added": 46,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 476
+    },
+    {
+      "sha": "3a57ffd23755f0aa735b92467d084817fb6bbbaf",
+      "authored": "2026-11-03T20:31:37+08:00",
+      "committed": "2026-11-03T20:31:37+08:00",
+      "subject": "每日学习与四选一检测界面：任务生成、滚动背诵、SRS 调度、答对答错记录",
+      "files": [
+        {
+          "path": "lib/src/app.dart",
+          "added": 2,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/services.dart",
+          "added": 4,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/learning_service.dart",
+          "added": 191,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/home_screen.dart",
+          "added": 5,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/learning_screen.dart",
+          "added": 505,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/learning_service_test.dart",
+          "added": 99,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 806
+    },
+    {
+      "sha": "4fecd2d0a645b413d7253b5b6d2c8dc37b2bcfe4",
+      "authored": "2026-11-03T20:52:47+08:00",
+      "committed": "2026-11-03T20:52:47+08:00",
+      "subject": "学习页改进：明确的生成任务按钮、手动挑词、任务计数与无词原因提示",
+      "files": [
+        {
+          "path": "lib/src/learning/learning_service.dart",
+          "added": 33,
+          "deleted": 7,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/learning_screen.dart",
+          "added": 175,
+          "deleted": 11,
+          "binary": false
+        },
+        {
+          "path": "test/learning_service_test.dart",
+          "added": 37,
+          "deleted": 3,
+          "binary": false
+        }
+      ],
+      "lines": 266
+    },
+    {
+      "sha": "4e792df2a4184e802937bdb50912086f3fbf7e70",
+      "authored": "2026-11-03T21:56:13+08:00",
+      "committed": "2026-11-03T21:56:13+08:00",
+      "subject": "修复：词库挑选弹窗标记已在今日任务中的单词，避免'已加入0个'的困惑",
+      "files": [
+        {
+          "path": "lib/src/learning/learning_service.dart",
+          "added": 7,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/learning_screen.dart",
+          "added": 47,
+          "deleted": 20,
+          "binary": false
+        }
+      ],
+      "lines": 74
+    },
+    {
+      "sha": "77df11241f63e5b3691a80376ddc2f5b46b9eb37",
+      "authored": "2026-11-03T22:04:09+08:00",
+      "committed": "2026-11-03T22:04:09+08:00",
+      "subject": "新增'重新学习今日单词'按钮，支持重复学习和重复作答",
+      "files": [
+        {
+          "path": "lib/src/learning/learning_service.dart",
+          "added": 8,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/learning_screen.dart",
+          "added": 30,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "test/learning_service_test.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        }
+      ],
+      "lines": 45
+    },
+    {
+      "sha": "88b5b7867f4c665cc03215c95d0ed0319d9a5117",
+      "authored": "2026-11-03T22:08:34+08:00",
+      "committed": "2026-11-03T22:08:34+08:00",
+      "subject": "修复：今日任务统计漏掉手动任务，改为按新词/复习/手动分类统计并显示总数",
+      "files": [
+        {
+          "path": "lib/src/learning/learning_service.dart",
+          "added": 39,
+          "deleted": 5,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/learning_screen.dart",
+          "added": 7,
+          "deleted": 8,
+          "binary": false
+        },
+        {
+          "path": "test/learning_service_test.dart",
+          "added": 6,
+          "deleted": 3,
+          "binary": false
+        }
+      ],
+      "lines": 68
+    },
+    {
+      "sha": "0eef23dc8a1563e71ab1be6d34c7eeaca85e4b46",
+      "authored": "2026-11-03T22:30:15+08:00",
+      "committed": "2026-11-03T22:30:15+08:00",
+      "subject": "跨设备同步：WebDAV 传输层、同步服务（凭据存储/自动重试/状态）、同步界面与自动同步 + 测试",
+      "files": [
+        {
+          "path": "lib/main.dart",
+          "added": 16,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/app.dart",
+          "added": 2,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/services.dart",
+          "added": 8,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/sync/sync_engine.dart",
+          "added": 2,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "lib/src/sync/sync_service.dart",
+          "added": 151,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/sync/transports/directory_transport.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/sync/transports/sync_transport.dart",
+          "added": 3,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/sync/transports/webdav_transport.dart",
+          "added": 86,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/home_screen.dart",
+          "added": 5,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/sync_screen.dart",
+          "added": 183,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "pubspec.lock",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "pubspec.yaml",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/sync_service_test.dart",
+          "added": 86,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/webdav_transport_test.dart",
+          "added": 56,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 609
+    },
+    {
+      "sha": "f6082904e80b29f81cab8c44119e552ff5aa41f0",
+      "authored": "2026-11-03T22:50:12+08:00",
+      "committed": "2026-11-03T22:50:12+08:00",
+      "subject": "暂停同步（关闭自动/定时同步、隐藏入口、保留代码）+ 修复按词书/Unit抽词去重",
+      "files": [
+        {
+          "path": "lib/main.dart",
+          "added": 0,
+          "deleted": 16,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/daily_task.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/home_screen.dart",
+          "added": 0,
+          "deleted": 5,
+          "binary": false
+        }
+      ],
+      "lines": 23
+    },
+    {
+      "sha": "83b12b6954a65827fe30311bc726402571ef6361",
+      "authored": "2026-11-03T23:00:30+08:00",
+      "committed": "2026-11-03T23:00:30+08:00",
+      "subject": "第二阶段：学习统计（每日新词、近7天趋势图、热力图、测试正确率、按日期看记录）+ 测试",
+      "files": [
+        {
+          "path": "lib/src/app.dart",
+          "added": 2,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/services.dart",
+          "added": 4,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/stats_service.dart",
+          "added": 150,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/home_screen.dart",
+          "added": 5,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/stats_screen.dart",
+          "added": 337,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/stats_service_test.dart",
+          "added": 47,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 545
+    },
+    {
+      "sha": "7d4c6e60a63f3db46b0ad21934afa72db988bac7",
+      "authored": "2026-11-04T09:27:31+08:00",
+      "committed": "2026-11-04T09:27:31+08:00",
+      "subject": "修复统计热力图/图表、四选一重复选项；新增正确率折线、周月年切换、添加单词词性字段与回车流",
+      "files": [
+        {
+          "path": "lib/src/learning/quiz.dart",
+          "added": 4,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/add_word_dialog.dart",
+          "added": 164,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/home_screen.dart",
+          "added": 3,
+          "deleted": 42,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/stats_screen.dart",
+          "added": 228,
+          "deleted": 49,
+          "binary": false
+        },
+        {
+          "path": "test/learning_service_test.dart",
+          "added": 3,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 494
+    },
+    {
+      "sha": "37346cc8d7825edb02fc68a2b89d992b50bbfe34",
+      "authored": "2026-11-04T09:35:28+08:00",
+      "committed": "2026-11-04T09:35:28+08:00",
+      "subject": "修复年视图灰屏：按月聚合时对 record 排序改为显式比较器",
+      "files": [
+        {
+          "path": "lib/src/ui/stats_screen.dart",
+          "added": 5,
+          "deleted": 1,
+          "binary": false
+        }
+      ],
+      "lines": 6
+    },
+    {
+      "sha": "d74139a3198f7c864eefeab364ab508f6fd32810",
+      "authored": "2026-11-04T09:40:11+08:00",
+      "committed": "2026-11-04T09:40:11+08:00",
+      "subject": "界面字体改为微软雅黑（提取并打包 msyh.ttf/msyhbd.ttf）",
+      "files": [
+        {
+          "path": "assets/fonts/msyh.ttf",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        },
+        {
+          "path": "assets/fonts/msyhbd.ttf",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        },
+        {
+          "path": "lib/src/app.dart",
+          "added": 2,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "pubspec.yaml",
+          "added": 7,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 9
+    },
+    {
+      "sha": "c7d4bcc3d5837fdf541db6bce292e450b6f4fe03",
+      "authored": "2026-11-04T09:43:59+08:00",
+      "committed": "2026-11-04T09:43:59+08:00",
+      "subject": "第三阶段：回收站（恢复误删单词）+ 单词详情页音标（英/美）与派生词/近义词",
+      "files": [
+        {
+          "path": "lib/src/app.dart",
+          "added": 2,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/word_repository.dart",
+          "added": 20,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/home_screen.dart",
+          "added": 5,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/recycle_bin_screen.dart",
+          "added": 65,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 169,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/word_management_test.dart",
+          "added": 12,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 273
+    },
+    {
+      "sha": "746ba5ecc853e0f4d4c17e79dfa8a1c1c2aead99",
+      "authored": "2026-11-04T09:49:38+08:00",
+      "committed": "2026-11-04T09:49:38+08:00",
+      "subject": "第三阶段：Markdown 双向链接（[[单词]]跳转+反向链接）、本词专属用法、词库排序（字典序/最近添加）",
+      "files": [
+        {
+          "path": "lib/src/data/repositories/word_repository.dart",
+          "added": 11,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/vocabulary_screen.dart",
+          "added": 22,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 77,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/word_management_test.dart",
+          "added": 11,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 124
+    },
+    {
+      "sha": "d44ced894a0601a429dacb7aa74d55b301201c2e",
+      "authored": "2026-11-04T09:58:10+08:00",
+      "committed": "2026-11-04T09:58:10+08:00",
+      "subject": "词库列表加排序切换与快捷操作（删除/加入词书）；派生词/近义词改为双向链接",
+      "files": [
+        {
+          "path": "lib/src/data/repositories/relation_repository.dart",
+          "added": 22,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/vocabulary_screen.dart",
+          "added": 119,
+          "deleted": 18,
+          "binary": false
+        },
+        {
+          "path": "test/word_management_test.dart",
+          "added": 18,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 177
+    },
+    {
+      "sha": "17c459e96ba11014db58c53c859dc239cffa1f51",
+      "authored": "2026-11-04T12:55:25+08:00",
+      "committed": "2026-11-04T12:55:25+08:00",
+      "subject": "派生词/近义词可直接新建单词并链接；添加单词页支持词书/Unit 分类（含先不分类）",
+      "files": [
+        {
+          "path": "lib/src/ui/add_word_dialog.dart",
+          "added": 73,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/home_screen.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 33,
+          "deleted": 10,
+          "binary": false
+        }
+      ],
+      "lines": 120
+    },
+    {
+      "sha": "8e28b50f245b4eed6a6294d261b1727e90edbde6",
+      "authored": "2026-11-04T13:08:16+08:00",
+      "committed": "2026-11-04T13:08:16+08:00",
+      "subject": "派生/近义词可点击跳转；词库词族分组显示（主词+缩进派生词+折叠）；添加单词去掉Unit、词书回车选择",
+      "files": [
+        {
+          "path": "lib/src/data/repositories/relation_repository.dart",
+          "added": 7,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/add_word_dialog.dart",
+          "added": 55,
+          "deleted": 60,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/vocabulary_screen.dart",
+          "added": 128,
+          "deleted": 28,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 7,
+          "deleted": 5,
+          "binary": false
+        }
+      ],
+      "lines": 290
+    },
+    {
+      "sha": "7b93d2a700e79bb53e80a19437b4d28f21749def",
+      "authored": "2026-11-04T13:23:31+08:00",
+      "committed": "2026-11-04T13:23:31+08:00",
+      "subject": "词书选择改为高亮标签+Tab切换；词库主词与无词族单词左对齐",
+      "files": [
+        {
+          "path": "lib/src/ui/add_word_dialog.dart",
+          "added": 30,
+          "deleted": 22,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/vocabulary_screen.dart",
+          "added": 6,
+          "deleted": 7,
+          "binary": false
+        }
+      ],
+      "lines": 65
+    },
+    {
+      "sha": "52c87fd0557f19b85a3b56d6580b98b46efddaf6",
+      "authored": "2026-11-04T13:36:06+08:00",
+      "committed": "2026-11-04T13:36:06+08:00",
+      "subject": "修复：删除词后词库死循环、双向链接历史数据修复、派生/近义词分栏、回收站彻底删除与清空、重复单词检测",
+      "files": [
+        {
+          "path": "lib/src/core/services.dart",
+          "added": 2,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/relation_repository.dart",
+          "added": 28,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/word_repository.dart",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/add_word_dialog.dart",
+          "added": 10,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/recycle_bin_screen.dart",
+          "added": 77,
+          "deleted": 8,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/vocabulary_screen.dart",
+          "added": 6,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 34,
+          "deleted": 21,
+          "binary": false
+        },
+        {
+          "path": "test/word_management_test.dart",
+          "added": 31,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 245
+    },
+    {
+      "sha": "eb6db6607dc8a94b8001728d14bc0f9bdd0d1697",
+      "authored": "2026-11-04T13:38:38+08:00",
+      "committed": "2026-11-04T13:38:38+08:00",
+      "subject": "词族共享用法：单词详情页创建/加入词族 + 共享用法笔记自动保存",
+      "files": [
+        {
+          "path": "lib/src/data/repositories/relation_repository.dart",
+          "added": 7,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 142,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 149
+    },
+    {
+      "sha": "40a2f9c18cb9867fa7bb7913a9be02efc9ea266d",
+      "authored": "2026-11-04T14:51:26+08:00",
+      "committed": "2026-11-04T14:51:26+08:00",
+      "subject": "合并笔记为'本词专属用法'；搜索支持部分匹配+中文；词族自动分组（主词规则+重命名）；词库全排序/分类视图+场景分类",
+      "files": [
+        {
+          "path": "lib/src/core/services.dart",
+          "added": 2,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/relation_repository.dart",
+          "added": 78,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/word_repository.dart",
+          "added": 28,
+          "deleted": 7,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/add_word_dialog.dart",
+          "added": 71,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/vocabulary_screen.dart",
+          "added": 158,
+          "deleted": 49,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 34,
+          "deleted": 36,
+          "binary": false
+        }
+      ],
+      "lines": 464
+    },
+    {
+      "sha": "faf1ba4943eb931dc3c900548d3171bf7c7c4ffd",
+      "authored": "2026-11-04T15:07:49+08:00",
+      "committed": "2026-11-04T15:07:49+08:00",
+      "subject": "场景进键盘流+焦点高亮；词书去掉Unit直接列单词；主页加场景按钮",
+      "files": [
+        {
+          "path": "lib/src/data/repositories/wordbook_repository.dart",
+          "added": 10,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/add_word_dialog.dart",
+          "added": 117,
+          "deleted": 48,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/home_screen.dart",
+          "added": 11,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/vocabulary_screen.dart",
+          "added": 10,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/wordbooks_screen.dart",
+          "added": 18,
+          "deleted": 34,
+          "binary": false
+        }
+      ],
+      "lines": 251
+    },
+    {
+      "sha": "5efd30c2b0cee49ebd554a71e2b8a69f82b53f9e",
+      "authored": "2026-11-04T15:11:15+08:00",
+      "committed": "2026-11-04T15:11:15+08:00",
+      "subject": "第四阶段：词书导入（CSV/JSON 文件导入）接入界面",
+      "files": [
+        {
+          "path": "lib/src/core/services.dart",
+          "added": 4,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/wordbooks_screen.dart",
+          "added": 73,
+          "deleted": 1,
+          "binary": false
+        }
+      ],
+      "lines": 78
+    },
+    {
+      "sha": "38a23ae2e6bbe923b45d356b7324074365116bde",
+      "authored": "2026-11-07T21:02:29+08:00",
+      "committed": "2026-11-07T21:02:29+08:00",
+      "subject": "Complete Word Wide offline workspace and repair bidirectional navigation",
+      "files": [
+        {
+          "path": "README.md",
+          "added": 25,
+          "deleted": 28,
+          "binary": false
+        },
+        {
+          "path": "assets/wordbooks/LICENSES.txt",
+          "added": 52,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "assets/wordbooks/cet4.json",
+          "added": 3817,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "assets/wordbooks/cet6.json",
+          "added": 5373,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/architecture.md",
+          "added": 2,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/release-readiness.md",
+          "added": 64,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/main.dart",
+          "added": 26,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "lib/src/app.dart",
+          "added": 287,
+          "deleted": 15,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/data_profile.dart",
+          "added": 44,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/services.dart",
+          "added": 36,
+          "deleted": 31,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/wiki_links.dart",
+          "added": 22,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/windows_speech.dart",
+          "added": 42,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/relation_repository.dart",
+          "added": 116,
+          "deleted": 15,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/study_repository.dart",
+          "added": 48,
+          "deleted": 9,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/word_repository.dart",
+          "added": 237,
+          "deleted": 47,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/wordbook_repository.dart",
+          "added": 52,
+          "deleted": 24,
+          "binary": false
+        },
+        {
+          "path": "lib/src/domain/sorting/saved_views.dart",
+          "added": 44,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/import_export/backup.dart",
+          "added": 175,
+          "deleted": 25,
+          "binary": false
+        },
+        {
+          "path": "lib/src/import_export/cet4_sample.dart",
+          "added": 43,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/import_export/cet6_sample.dart",
+          "added": 43,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/import_export/markdown_exporter.dart",
+          "added": 48,
+          "deleted": 11,
+          "binary": false
+        },
+        {
+          "path": "lib/src/import_export/markdown_importer.dart",
+          "added": 126,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/import_export/wordbook_importer.dart",
+          "added": 471,
+          "deleted": 30,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/daily_task.dart",
+          "added": 20,
+          "deleted": 5,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/learning_service.dart",
+          "added": 188,
+          "deleted": 43,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/quiz.dart",
+          "added": 35,
+          "deleted": 17,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/reading_recommender.dart",
+          "added": 170,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/reading_vocabulary.dart",
+          "added": 86,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/stats_service.dart",
+          "added": 95,
+          "deleted": 16,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/add_word_dialog.dart",
+          "added": 7,
+          "deleted": 5,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/dashboard_components.dart",
+          "added": 210,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/data_profile_picker.dart",
+          "added": 78,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/data_screen.dart",
+          "added": 243,
+          "deleted": 43,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/dictionary_mapping_dialog.dart",
+          "added": 122,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/home_screen.dart",
+          "added": 406,
+          "deleted": 89,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/learning_screen.dart",
+          "added": 873,
+          "deleted": 226,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/markdown_export_action.dart",
+          "added": 81,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/quiz_history_screen.dart",
+          "added": 103,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/quiz_setup_screen.dart",
+          "added": 191,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/reading_screen.dart",
+          "added": 515,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/recycle_bin_screen.dart",
+          "added": 20,
+          "deleted": 14,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/stats_screen.dart",
+          "added": 170,
+          "deleted": 75,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/study_components.dart",
+          "added": 177,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/sync_screen.dart",
+          "added": 9,
+          "deleted": 6,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/vocabulary_screen.dart",
+          "added": 769,
+          "deleted": 158,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 1183,
+          "deleted": 288,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/wordbooks_screen.dart",
+          "added": 488,
+          "deleted": 89,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/workspace_components.dart",
+          "added": 121,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/workspace_frame.dart",
+          "added": 324,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/workspace_page.dart",
+          "added": 245,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "pubspec.yaml",
+          "added": 2,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/backup_test.dart",
+          "added": 19,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/completion_regression_test.dart",
+          "added": 102,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/data_profile_test.dart",
+          "added": 39,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/dictionary_mapping_test.dart",
+          "added": 42,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/importer_test.dart",
+          "added": 253,
+          "deleted": 7,
+          "binary": false
+        },
+        {
+          "path": "test/learning_service_test.dart",
+          "added": 129,
+          "deleted": 8,
+          "binary": false
+        },
+        {
+          "path": "test/reading_vocabulary_test.dart",
+          "added": 168,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/secondary_pages_test.dart",
+          "added": 128,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/test_db.dart",
+          "added": 8,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "test/word_management_test.dart",
+          "added": 115,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "test/wordbook_test.dart",
+          "added": 46,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/workspace_navigation_test.dart",
+          "added": 82,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "web/favicon.svg",
+          "added": 4,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "web/index.html",
+          "added": 5,
+          "deleted": 4,
+          "binary": false
+        },
+        {
+          "path": "web/manifest.json",
+          "added": 6,
+          "deleted": 6,
+          "binary": false
+        },
+        {
+          "path": "windows/runner/Runner.rc",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "windows/runner/flutter_window.cpp",
+          "added": 51,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "windows/runner/main.cpp",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        }
+      ],
+      "lines": 20671
+    },
+    {
+      "sha": "ad604fe9b4566a0e8096b8853e546107bf8532b1",
+      "authored": "2026-11-07T22:15:17+08:00",
+      "committed": "2026-11-07T22:15:17+08:00",
+      "subject": "Refine quiz cards and prioritize capsule-based word notes",
+      "files": [
+        {
+          "path": "lib/src/ui/learning_screen.dart",
+          "added": 246,
+          "deleted": 83,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/quiz_components.dart",
+          "added": 156,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 479,
+          "deleted": 381,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/workspace_page.dart",
+          "added": 28,
+          "deleted": 11,
+          "binary": false
+        },
+        {
+          "path": "test/secondary_pages_test.dart",
+          "added": 204,
+          "deleted": 30,
+          "binary": false
+        }
+      ],
+      "lines": 1618
+    },
+    {
+      "sha": "3b2cb234b8c718e3240af0404fb4dbce3ac5d417",
+      "authored": "2026-11-07T23:02:48+08:00",
+      "committed": "2026-11-07T23:02:48+08:00",
+      "subject": "Rework detail into paired note panels and submit quiz choices immediately",
+      "files": [
+        {
+          "path": "docs/current-layout.md",
+          "added": 20,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/app.dart",
+          "added": 24,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/word_detail_notes.dart",
+          "added": 8,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/learning_screen.dart",
+          "added": 28,
+          "deleted": 41,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/quiz_components.dart",
+          "added": 31,
+          "deleted": 6,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 616,
+          "deleted": 487,
+          "binary": false
+        },
+        {
+          "path": "test/secondary_pages_test.dart",
+          "added": 142,
+          "deleted": 42,
+          "binary": false
+        },
+        {
+          "path": "test/word_detail_notes_test.dart",
+          "added": 10,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 1456
+    },
+    {
+      "sha": "039c15a0ab63e99eb08859dd18e51aed00282dda",
+      "authored": "2026-11-07T23:46:24+08:00",
+      "committed": "2026-11-07T23:46:24+08:00",
+      "subject": "Compact word detail controls into one row above equal note panels",
+      "files": [
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 197,
+          "deleted": 73,
+          "binary": false
+        },
+        {
+          "path": "test/secondary_pages_test.dart",
+          "added": 14,
+          "deleted": 6,
+          "binary": false
+        }
+      ],
+      "lines": 290
+    },
+    {
+      "sha": "4cc2091bd0d8b4bb55156f50444766ce13ddbd84",
+      "authored": "2026-11-08T01:55:26+08:00",
+      "committed": "2026-11-08T01:55:26+08:00",
+      "subject": "Unify vocabulary lists and detail panels, add review visualizations",
+      "files": [
+        {
+          "path": "lib/src/app.dart",
+          "added": 26,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/review_projection.dart",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/dialog_submit.dart",
+          "added": 69,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/home_screen.dart",
+          "added": 0,
+          "deleted": 4,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/learning_screen.dart",
+          "added": 30,
+          "deleted": 46,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/recycle_bin_screen.dart",
+          "added": 1,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/review_plan_screen.dart",
+          "added": 354,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/study_components.dart",
+          "added": 4,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/vocabulary_screen.dart",
+          "added": 238,
+          "deleted": 240,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 277,
+          "deleted": 89,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_table.dart",
+          "added": 224,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/wordbooks_screen.dart",
+          "added": 135,
+          "deleted": 79,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/workspace_page.dart",
+          "added": 6,
+          "deleted": 6,
+          "binary": false
+        },
+        {
+          "path": "test/review_projection_test.dart",
+          "added": 29,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/secondary_pages_test.dart",
+          "added": 111,
+          "deleted": 34,
+          "binary": false
+        },
+        {
+          "path": "test/ui_polish_extended_test.dart",
+          "added": 225,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 2260
+    },
+    {
+      "sha": "0e9a437cc6c20f1245ba477e02e9b622350cbee7",
+      "authored": "2026-11-08T10:32:38+08:00",
+      "committed": "2026-11-08T10:32:38+08:00",
+      "subject": "Add family mastery, scene catalog and scoped keyboard search",
+      "files": [
+        {
+          "path": "lib/src/app.dart",
+          "added": 2,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/search_query.dart",
+          "added": 19,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/family_catalog.dart",
+          "added": 114,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/word_repository.dart",
+          "added": 52,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/word_mastery.dart",
+          "added": 40,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/app_select.dart",
+          "added": 76,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/families_screen.dart",
+          "added": 387,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/home_screen.dart",
+          "added": 49,
+          "deleted": 5,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/learning_screen.dart",
+          "added": 14,
+          "deleted": 18,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/review_plan_screen.dart",
+          "added": 17,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/stats_screen.dart",
+          "added": 5,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/vocabulary_screen.dart",
+          "added": 1,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 72,
+          "deleted": 42,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_table.dart",
+          "added": 75,
+          "deleted": 65,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/wordbooks_screen.dart",
+          "added": 235,
+          "deleted": 38,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/workspace_frame.dart",
+          "added": 267,
+          "deleted": 152,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/workspace_page.dart",
+          "added": 4,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/families_ui_test.dart",
+          "added": 204,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/family_mastery_test.dart",
+          "added": 125,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/scoped_search_test.dart",
+          "added": 49,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/search_keyboard_scenes_test.dart",
+          "added": 149,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/secondary_pages_test.dart",
+          "added": 1,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 2281
+    },
+    {
+      "sha": "1dc2baa3b92d196755fef381cf37108f57a5eca6",
+      "authored": "2026-11-08T11:21:02+08:00",
+      "committed": "2026-11-08T11:21:02+08:00",
+      "subject": "Flatten book UI, add safe category deletion and unclassified words",
+      "files": [
+        {
+          "path": "lib/src/core/services.dart",
+          "added": 4,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/word_repository.dart",
+          "added": 4,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/wordbook_repository.dart",
+          "added": 28,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/dictionary_mapping_dialog.dart",
+          "added": 0,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/families_screen.dart",
+          "added": 33,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/home_screen.dart",
+          "added": 30,
+          "deleted": 9,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/learning_screen.dart",
+          "added": 3,
+          "deleted": 30,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/quiz_setup_screen.dart",
+          "added": 4,
+          "deleted": 33,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/stats_screen.dart",
+          "added": 3,
+          "deleted": 25,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/unclassified_words_screen.dart",
+          "added": 121,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/vocabulary_screen.dart",
+          "added": 26,
+          "deleted": 65,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 26,
+          "deleted": 38,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/wordbooks_screen.dart",
+          "added": 180,
+          "deleted": 316,
+          "binary": false
+        },
+        {
+          "path": "test/catalog_delete_test.dart",
+          "added": 95,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/flat_catalog_ui_test.dart",
+          "added": 156,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 1230
+    },
+    {
+      "sha": "4c113b145c87f4d8396d453e5476eedfb8b2f247",
+      "authored": "2026-11-08T12:15:05+08:00",
+      "committed": "2026-11-08T12:15:05+08:00",
+      "subject": "Add persistent article reading foundation and catalog word markers",
+      "files": [
+        {
+          "path": "docs/article-reading-plan.md",
+          "added": 76,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/app.dart",
+          "added": 22,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/services.dart",
+          "added": 14,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/word_marks.dart",
+          "added": 50,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/catalog_preferences.dart",
+          "added": 70,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/database.dart",
+          "added": 3,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/article_repository.dart",
+          "added": 113,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/wordbook_repository.dart",
+          "added": 10,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/schema.dart",
+          "added": 17,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/import_export/backup.dart",
+          "added": 8,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/learning_service.dart",
+          "added": 4,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/stats_service.dart",
+          "added": 4,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_focus.dart",
+          "added": 3,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/articles_screen.dart",
+          "added": 460,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/families_screen.dart",
+          "added": 13,
+          "deleted": 10,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/home_screen.dart",
+          "added": 19,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/learning_screen.dart",
+          "added": 23,
+          "deleted": 6,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/quiz_history_screen.dart",
+          "added": 3,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/recent_words_screen.dart",
+          "added": 60,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/recycle_bin_screen.dart",
+          "added": 4,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/review_plan_screen.dart",
+          "added": 9,
+          "deleted": 4,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/stats_screen.dart",
+          "added": 2,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/vocabulary_screen.dart",
+          "added": 3,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 9,
+          "deleted": 4,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_label.dart",
+          "added": 66,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_table.dart",
+          "added": 3,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/wordbooks_screen.dart",
+          "added": 166,
+          "deleted": 26,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/workspace_frame.dart",
+          "added": 16,
+          "deleted": 11,
+          "binary": false
+        },
+        {
+          "path": "test/article_migration_test.dart",
+          "added": 43,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/article_repository_test.dart",
+          "added": 46,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/articles_ui_test.dart",
+          "added": 73,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/catalog_delete_test.dart",
+          "added": 2,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/marks_catalog_test.dart",
+          "added": 81,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/secondary_pages_test.dart",
+          "added": 39,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/test_db.dart",
+          "added": 3,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/wordbook_test.dart",
+          "added": 2,
+          "deleted": 1,
+          "binary": false
+        }
+      ],
+      "lines": 1622
+    },
+    {
+      "sha": "223e19c6407e0d8211b1e467b28685b1a9db2f51",
+      "authored": "2026-11-08T17:37:56+08:00",
+      "committed": "2026-11-08T17:37:56+08:00",
+      "subject": "Complete article links and usage sources; add adaptable reading workspace and preferences",
+      "files": [
+        {
+          "path": "docs/article-reading-plan.md",
+          "added": 37,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/app.dart",
+          "added": 24,
+          "deleted": 16,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/interface_preferences.dart",
+          "added": 227,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/navigation_order.dart",
+          "added": 47,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/services.dart",
+          "added": 22,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/article_events.dart",
+          "added": 6,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/article_formatting_repository.dart",
+          "added": 82,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/article_links_repository.dart",
+          "added": 493,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/article_repository.dart",
+          "added": 83,
+          "deleted": 15,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/relation_repository.dart",
+          "added": 15,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/word_repository.dart",
+          "added": 27,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/schema.dart",
+          "added": 53,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/text_ranges.dart",
+          "added": 91,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/import_export/backup.dart",
+          "added": 13,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_actions.dart",
+          "added": 402,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_reading_text.dart",
+          "added": 107,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_typography.dart",
+          "added": 253,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/articles_screen.dart",
+          "added": 1166,
+          "deleted": 306,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/home_screen.dart",
+          "added": 8,
+          "deleted": 46,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/interface_settings.dart",
+          "added": 295,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/navigation_editor.dart",
+          "added": 114,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/recent_words_screen.dart",
+          "added": 6,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 82,
+          "deleted": 17,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/workspace_frame.dart",
+          "added": 191,
+          "deleted": 160,
+          "binary": false
+        },
+        {
+          "path": "test/article_boundaries_test.dart",
+          "added": 114,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/article_layout_test.dart",
+          "added": 97,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/article_links_test.dart",
+          "added": 148,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/article_migration_test.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/article_selection_test.dart",
+          "added": 44,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/article_workflow_ui_test.dart",
+          "added": 198,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/articles_ui_test.dart",
+          "added": 13,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "test/reader_controls_ui_test.dart",
+          "added": 119,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/reader_preferences_test.dart",
+          "added": 91,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/workspace_navigation_test.dart",
+          "added": 13,
+          "deleted": 4,
+          "binary": false
+        }
+      ],
+      "lines": 5261
+    },
+    {
+      "sha": "d0b7134232f62d406971fc6a7e96fe397e32858b",
+      "authored": "2026-11-08T19:24:59+08:00",
+      "committed": "2026-11-08T19:24:59+08:00",
+      "subject": "Polish reading panels and toolbar; add offline word forms and concise glosses",
+      "files": [
+        {
+          "path": "docs/article-reading-plan.md",
+          "added": 31,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/concise_gloss.dart",
+          "added": 73,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/word_forms.dart",
+          "added": 91,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_actions.dart",
+          "added": 30,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_reading_text.dart",
+          "added": 102,
+          "deleted": 38,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_typography.dart",
+          "added": 63,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/articles_screen.dart",
+          "added": 112,
+          "deleted": 78,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/panel_toggle_icon.dart",
+          "added": 44,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 12,
+          "deleted": 29,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/workspace_frame.dart",
+          "added": 2,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/article_selection_test.dart",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "test/article_workflow_ui_test.dart",
+          "added": 5,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/articles_ui_test.dart",
+          "added": 2,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/families_ui_test.dart",
+          "added": 4,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/flat_catalog_ui_test.dart",
+          "added": 8,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/reader_controls_ui_test.dart",
+          "added": 95,
+          "deleted": 4,
+          "binary": false
+        },
+        {
+          "path": "test/reader_polish_test.dart",
+          "added": 78,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 911
+    },
+    {
+      "sha": "9dcaa17ab2a5ecb65236ff2d4e82dc65ec836a98",
+      "authored": "2026-11-08T20:17:19+08:00",
+      "committed": "2026-11-08T20:17:19+08:00",
+      "subject": "Add independent typography settings and theme-aware reading details",
+      "files": [
+        {
+          "path": "docs/article-reading-plan.md",
+          "added": 20,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/app.dart",
+          "added": 10,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/interface_preferences.dart",
+          "added": 38,
+          "deleted": 4,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/article_formatting_repository.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/app_select.dart",
+          "added": 1,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_reading_text.dart",
+          "added": 3,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_typography.dart",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/articles_screen.dart",
+          "added": 52,
+          "deleted": 40,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/font_settings.dart",
+          "added": 105,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/interface_settings.dart",
+          "added": 2,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/learning_screen.dart",
+          "added": 15,
+          "deleted": 35,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/quiz_components.dart",
+          "added": 3,
+          "deleted": 5,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/review_plan_screen.dart",
+          "added": 1,
+          "deleted": 5,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/study_components.dart",
+          "added": 14,
+          "deleted": 5,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/theme_colors.dart",
+          "added": 5,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 18,
+          "deleted": 33,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_label.dart",
+          "added": 8,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/workspace_page.dart",
+          "added": 9,
+          "deleted": 10,
+          "binary": false
+        },
+        {
+          "path": "test/article_selection_test.dart",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "test/families_ui_test.dart",
+          "added": 4,
+          "deleted": 5,
+          "binary": false
+        },
+        {
+          "path": "test/font_theme_ui_test.dart",
+          "added": 109,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/reader_polish_test.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/reader_preferences_test.dart",
+          "added": 6,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/secondary_pages_test.dart",
+          "added": 8,
+          "deleted": 2,
+          "binary": false
+        }
+      ],
+      "lines": 597
+    },
+    {
+      "sha": "2bf0a3c39ea906690065cf3845731562b3d1f148",
+      "authored": "2026-11-08T21:26:00+08:00",
+      "committed": "2026-11-08T21:26:00+08:00",
+      "subject": "Unify definition provenance and priority; add article filters and search aliases",
+      "files": [
+        {
+          "path": "docs/article-reading-plan.md",
+          "added": 23,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/app.dart",
+          "added": 68,
+          "deleted": 33,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/interface_preferences.dart",
+          "added": 35,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/search_query.dart",
+          "added": 14,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/family_catalog.dart",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/models.dart",
+          "added": 2,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/article_links_repository.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/article_repository.dart",
+          "added": 4,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/relation_repository.dart",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/word_repository.dart",
+          "added": 88,
+          "deleted": 7,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/schema.dart",
+          "added": 16,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/import_export/wordbook_importer.dart",
+          "added": 65,
+          "deleted": 9,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/learning_service.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/app_select.dart",
+          "added": 8,
+          "deleted": 5,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_typography.dart",
+          "added": 5,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/articles_screen.dart",
+          "added": 83,
+          "deleted": 15,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/font_settings.dart",
+          "added": 50,
+          "deleted": 15,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/interface_settings.dart",
+          "added": 21,
+          "deleted": 16,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/search_alias_settings.dart",
+          "added": 112,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/stats_screen.dart",
+          "added": 65,
+          "deleted": 37,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/vocabulary_screen.dart",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 17,
+          "deleted": 7,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_label.dart",
+          "added": 2,
+          "deleted": 6,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_table.dart",
+          "added": 4,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "test/article_migration_test.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/catalog_features_test.dart",
+          "added": 129,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/catalog_features_ui_test.dart",
+          "added": 123,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/importer_test.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        }
+      ],
+      "lines": 1118
+    },
+    {
+      "sha": "3f7f35c3b4a46c68c0f661b998926e9ed26e4398",
+      "authored": "2026-11-08T23:59:56+08:00",
+      "committed": "2026-11-08T23:59:56+08:00",
+      "subject": "Complete article usage links, note modes and meaning source preferences",
+      "files": [
+        {
+          "path": "docs/article-reading-plan.md",
+          "added": 18,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/app.dart",
+          "added": 0,
+          "deleted": 4,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/concise_gloss.dart",
+          "added": 3,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/definition_parts.dart",
+          "added": 45,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/article_links_repository.dart",
+          "added": 40,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/word_repository.dart",
+          "added": 30,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/schema.dart",
+          "added": 16,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/import_export/backup.dart",
+          "added": 3,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/import_export/wordbook_importer.dart",
+          "added": 22,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/add_word_dialog.dart",
+          "added": 150,
+          "deleted": 40,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_actions.dart",
+          "added": 40,
+          "deleted": 12,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/articles_screen.dart",
+          "added": 118,
+          "deleted": 47,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/interface_settings.dart",
+          "added": 2,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/meaning_source.dart",
+          "added": 122,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/usage_editing_controller.dart",
+          "added": 41,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/usage_linked_text.dart",
+          "added": 120,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 226,
+          "deleted": 112,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_table.dart",
+          "added": 8,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "test/article_migration_test.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/reader_sources_v6_test.dart",
+          "added": 110,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/reader_sources_v6_ui_test.dart",
+          "added": 179,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 1517
+    },
+    {
+      "sha": "493600ca96807d8e79e09c48d6840e8825eeb937",
+      "authored": "2026-11-09T09:49:03+08:00",
+      "committed": "2026-11-09T09:49:03+08:00",
+      "subject": "Polish Markdown reading, resume positions and part-of-speech typography",
+      "files": [
+        {
+          "path": "docs/article-reading-plan.md",
+          "added": 14,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/reading_position.dart",
+          "added": 24,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/usage_markdown.dart",
+          "added": 50,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/add_word_dialog.dart",
+          "added": 2,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/articles_screen.dart",
+          "added": 66,
+          "deleted": 39,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/learning_screen.dart",
+          "added": 7,
+          "deleted": 4,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/meaning_source.dart",
+          "added": 2,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/part_of_speech.dart",
+          "added": 54,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/quiz_components.dart",
+          "added": 2,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/usage_input_dialog.dart",
+          "added": 65,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/usage_linked_text.dart",
+          "added": 25,
+          "deleted": 44,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/vocabulary_screen.dart",
+          "added": 68,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 7,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_table.dart",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "test/reader_sources_v6_ui_test.dart",
+          "added": 150,
+          "deleted": 5,
+          "binary": false
+        }
+      ],
+      "lines": 640
+    },
+    {
+      "sha": "6fecfa1de3d9e5abd2307d54053753a4a0eff425",
+      "authored": "2026-11-09T12:58:03+08:00",
+      "committed": "2026-11-09T12:58:03+08:00",
+      "subject": "Exit article focus mode with Escape",
+      "files": [
+        {
+          "path": "docs/article-reading-plan.md",
+          "added": 5,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/articles_screen.dart",
+          "added": 5,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/article_workflow_ui_test.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/articles_ui_test.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/reader_controls_ui_test.dart",
+          "added": 21,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 36
+    },
+    {
+      "sha": "b096d1b9b942a14b1f8bd162abc3fa2f24531250",
+      "authored": "2026-11-09T22:46:28+08:00",
+      "committed": "2026-11-09T22:46:28+08:00",
+      "subject": "Replace Word Wide app and web icons with supplied artwork",
+      "files": [
+        {
+          "path": "assets/branding/word_wide.png",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        },
+        {
+          "path": "lib/src/ui/workspace_frame.dart",
+          "added": 1,
+          "deleted": 8,
+          "binary": false
+        },
+        {
+          "path": "pubspec.yaml",
+          "added": 1,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "web/favicon.png",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        },
+        {
+          "path": "web/icons/Icon-192.png",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        },
+        {
+          "path": "web/icons/Icon-512.png",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        },
+        {
+          "path": "web/icons/Icon-maskable-192.png",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        },
+        {
+          "path": "web/icons/Icon-maskable-512.png",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        },
+        {
+          "path": "web/index.html",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "windows/runner/resources/app_icon.ico",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        }
+      ],
+      "lines": 12
+    },
+    {
+      "sha": "2bb9f49c5b61a47a9a8183df0842a087ff1df807",
+      "authored": "2026-11-09T23:15:23+08:00",
+      "committed": "2026-11-09T23:15:23+08:00",
+      "subject": "Unify article word creation and linking entry points",
+      "files": [
+        {
+          "path": "docs/article-reading-plan.md",
+          "added": 5,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/add_word_dialog.dart",
+          "added": 9,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_actions.dart",
+          "added": 1,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_reading_text.dart",
+          "added": 1,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/articles_screen.dart",
+          "added": 5,
+          "deleted": 8,
+          "binary": false
+        },
+        {
+          "path": "test/reader_sources_v6_ui_test.dart",
+          "added": 52,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 83
+    },
+    {
+      "sha": "3039cc034a5fc613dcc1d8d10b56a62e7130435b",
+      "authored": "2026-11-10T00:05:36+08:00",
+      "committed": "2026-11-10T00:05:36+08:00",
+      "subject": "Distinguish contextual usages from libraries and group appearance settings",
+      "files": [
+        {
+          "path": "docs/article-reading-plan.md",
+          "added": 5,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/app.dart",
+          "added": 48,
+          "deleted": 47,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/interface_preferences.dart",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/word_detail_notes.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/import_export/markdown_exporter.dart",
+          "added": 5,
+          "deleted": 5,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_reading_text.dart",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/articles_screen.dart",
+          "added": 10,
+          "deleted": 9,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/families_screen.dart",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/interface_settings.dart",
+          "added": 7,
+          "deleted": 4,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 15,
+          "deleted": 15,
+          "binary": false
+        },
+        {
+          "path": "test/article_selection_test.dart",
+          "added": 6,
+          "deleted": 6,
+          "binary": false
+        },
+        {
+          "path": "test/secondary_pages_test.dart",
+          "added": 7,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/ui_polish_extended_test.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/word_detail_notes_test.dart",
+          "added": 6,
+          "deleted": 2,
+          "binary": false
+        }
+      ],
+      "lines": 214
+    },
+    {
+      "sha": "ad7f598da20bf930ed8cfdf457cfb4a4eccb13b9",
+      "authored": "2026-11-10T08:42:28+08:00",
+      "committed": "2026-11-10T08:42:28+08:00",
+      "subject": "Clarify selected-text usage actions with add-to labels",
+      "files": [
+        {
+          "path": "lib/src/ui/articles_screen.dart",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        }
+      ],
+      "lines": 4
+    },
+    {
+      "sha": "12776d6eb246562f92e9d5b3a8616cac6e7ed28a",
+      "authored": "2026-11-10T09:02:45+08:00",
+      "committed": "2026-11-10T09:02:45+08:00",
+      "subject": "Keep portable user data beside the Word Wide application",
+      "files": [
+        {
+          "path": "README.md",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/data_profile.dart",
+          "added": 8,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/services.dart",
+          "added": 2,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/data_profile_test.dart",
+          "added": 65,
+          "deleted": 18,
+          "binary": false
+        },
+        {
+          "path": "windows/CMakeLists.txt",
+          "added": 4,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "windows/runner/resources/word_wide.portable",
+          "added": 1,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 104
+    },
+    {
+      "sha": "95986696987f5021fcebde4fbd24babcd6d98c95",
+      "authored": "2026-11-10T09:08:04+08:00",
+      "committed": "2026-11-10T09:08:04+08:00",
+      "subject": "Support Windows builds from the unified Chinese project directory",
+      "files": [
+        {
+          "path": "README.md",
+          "added": 3,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "tools/build_windows.ps1",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 29
+    },
+    {
+      "sha": "436c8e1a6670c1b83685dfe6920df4a7d90dec53",
+      "authored": "2026-11-10T13:03:53+08:00",
+      "committed": "2026-11-10T13:03:53+08:00",
+      "subject": "Fix article formatting history, selection tools and compact navigation",
+      "files": [
+        {
+          "path": "docs/article-editor.md",
+          "added": 12,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/app.dart",
+          "added": 1,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/article_formatting_repository.dart",
+          "added": 10,
+          "deleted": 4,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/article_repository.dart",
+          "added": 39,
+          "deleted": 19,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_reading_text.dart",
+          "added": 17,
+          "deleted": 9,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_typography.dart",
+          "added": 187,
+          "deleted": 16,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/articles_screen.dart",
+          "added": 221,
+          "deleted": 33,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/navigation_editor.dart",
+          "added": 5,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 55,
+          "deleted": 38,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/workspace_page.dart",
+          "added": 11,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "pubspec.lock",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "pubspec.yaml",
+          "added": 1,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/article_editing_regression_test.dart",
+          "added": 254,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/font_theme_ui_test.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "windows/runner/win32_window.cpp",
+          "added": 19,
+          "deleted": 3,
+          "binary": false
+        }
+      ],
+      "lines": 961
+    },
+    {
+      "sha": "9da9674c537ace6a7dd76aef044056553af5292a",
+      "authored": "2026-11-10T14:54:08+08:00",
+      "committed": "2026-11-10T14:54:08+08:00",
+      "subject": "Add catalog folders and bidirectional usage links; simplify article reading",
+      "files": [
+        {
+          "path": "docs/article-editor.md",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "docs/folders-and-usage-links.md",
+          "added": 29,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/services.dart",
+          "added": 6,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/article_links_repository.dart",
+          "added": 6,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/catalog_folder_repository.dart",
+          "added": 67,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/usage_word_links_repository.dart",
+          "added": 61,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/schema.dart",
+          "added": 30,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/import_export/backup.dart",
+          "added": 7,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_actions.dart",
+          "added": 10,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_reading_text.dart",
+          "added": 84,
+          "deleted": 80,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_typography.dart",
+          "added": 10,
+          "deleted": 156,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/articles_screen.dart",
+          "added": 55,
+          "deleted": 62,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/usage_linked_text.dart",
+          "added": 27,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/usage_word_links.dart",
+          "added": 276,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 180,
+          "deleted": 85,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/wordbooks_screen.dart",
+          "added": 216,
+          "deleted": 26,
+          "binary": false
+        },
+        {
+          "path": "pubspec.lock",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "pubspec.yaml",
+          "added": 0,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/article_editing_regression_test.dart",
+          "added": 25,
+          "deleted": 23,
+          "binary": false
+        },
+        {
+          "path": "test/article_selection_test.dart",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "test/folders_usage_links_test.dart",
+          "added": 158,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/folders_usage_links_ui_test.dart",
+          "added": 219,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/font_theme_ui_test.dart",
+          "added": 2,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/reader_polish_test.dart",
+          "added": 2,
+          "deleted": 4,
+          "binary": false
+        }
+      ],
+      "lines": 1926
+    },
+    {
+      "sha": "7aabeb3d1b48c5c252a32d5d14dee8e178c3b6a0",
+      "authored": "2026-11-10T16:04:09+08:00",
+      "committed": "2026-11-10T16:04:09+08:00",
+      "subject": "Use a split catalog folder sidebar and clarify usage linking and redo",
+      "files": [
+        {
+          "path": "docs/article-editor.md",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "docs/folders-and-usage-links.md",
+          "added": 7,
+          "deleted": 6,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/articles_screen.dart",
+          "added": 4,
+          "deleted": 8,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 7,
+          "deleted": 5,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/wordbooks_screen.dart",
+          "added": 441,
+          "deleted": 173,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/workspace_frame.dart",
+          "added": 36,
+          "deleted": 16,
+          "binary": false
+        },
+        {
+          "path": "test/article_editing_regression_test.dart",
+          "added": 37,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/catalog_sidebar_test.dart",
+          "added": 123,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/folders_usage_links_ui_test.dart",
+          "added": 20,
+          "deleted": 6,
+          "binary": false
+        }
+      ],
+      "lines": 894
+    },
+    {
+      "sha": "2177b655715cdbcc85582287cde3b088e73f06df",
+      "authored": "2026-11-10T16:39:09+08:00",
+      "committed": "2026-11-10T16:39:09+08:00",
+      "subject": "Make Word Wide branding return home and unify selection menu typography",
+      "files": [
+        {
+          "path": "lib/src/ui/article_actions.dart",
+          "added": 3,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_reading_text.dart",
+          "added": 3,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/articles_screen.dart",
+          "added": 5,
+          "deleted": 5,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/navigation_editor.dart",
+          "added": 6,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/selection_menu.dart",
+          "added": 30,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/wordbooks_screen.dart",
+          "added": 22,
+          "deleted": 8,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/workspace_frame.dart",
+          "added": 22,
+          "deleted": 8,
+          "binary": false
+        },
+        {
+          "path": "test/catalog_sidebar_test.dart",
+          "added": 16,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 131
+    },
+    {
+      "sha": "5888cc94d86ae19a21189b74011a89460554b92f",
+      "authored": "2026-11-17T20:44:47+08:00",
+      "committed": "2026-11-17T20:44:47+08:00",
+      "subject": "Measure native navigation, index quiz candidate membership, restore compact sidebars",
+      "files": [
+        {
+          "path": "docs/performance-20261110.md",
+          "added": 47,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/performance_probe.dart",
+          "added": 61,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/services.dart",
+          "added": 11,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/quiz.dart",
+          "added": 2,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/articles_screen.dart",
+          "added": 3,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/home_screen.dart",
+          "added": 2,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/learning_screen.dart",
+          "added": 3,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/navigation_editor.dart",
+          "added": 0,
+          "deleted": 6,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/stats_screen.dart",
+          "added": 2,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/vocabulary_screen.dart",
+          "added": 4,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 2,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/wordbooks_screen.dart",
+          "added": 10,
+          "deleted": 22,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/workspace_frame.dart",
+          "added": 34,
+          "deleted": 30,
+          "binary": false
+        },
+        {
+          "path": "test/catalog_sidebar_test.dart",
+          "added": 3,
+          "deleted": 19,
+          "binary": false
+        },
+        {
+          "path": "tools/perf_main.dart",
+          "added": 131,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 393
+    },
+    {
+      "sha": "12209c22a7730ce97f398cfee695e5ac29c40c31",
+      "authored": "2026-11-17T20:45:28+08:00",
+      "committed": "2026-11-17T20:45:28+08:00",
+      "subject": "Record successful Windows profile build and measurement limits",
+      "files": [
+        {
+          "path": "docs/performance-20261110.md",
+          "added": 2,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 2
+    },
+    {
+      "sha": "85f24c925e086948377cf667dff2f3be3b258344",
+      "authored": "2026-11-18T09:18:45+08:00",
+      "committed": "2026-11-18T09:18:45+08:00",
+      "subject": "Add persistent paragraph comments and keep catalog navigation expanded",
+      "files": [
+        {
+          "path": "docs/article-comments.md",
+          "added": 9,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/article_repository.dart",
+          "added": 19,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/schema.dart",
+          "added": 13,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/import_export/backup.dart",
+          "added": 2,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_reading_text.dart",
+          "added": 261,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/articles_screen.dart",
+          "added": 14,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/workspace_frame.dart",
+          "added": 3,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "test/article_comments_test.dart",
+          "added": 63,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/article_editing_regression_test.dart",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "test/article_layout_test.dart",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "test/article_selection_test.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/article_workflow_ui_test.dart",
+          "added": 5,
+          "deleted": 5,
+          "binary": false
+        },
+        {
+          "path": "test/articles_ui_test.dart",
+          "added": 2,
+          "deleted": 6,
+          "binary": false
+        },
+        {
+          "path": "test/catalog_sidebar_test.dart",
+          "added": 3,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "test/folders_usage_links_test.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/font_theme_ui_test.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/reader_controls_ui_test.dart",
+          "added": 5,
+          "deleted": 5,
+          "binary": false
+        },
+        {
+          "path": "test/reader_sources_v6_ui_test.dart",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        }
+      ],
+      "lines": 443
+    },
+    {
+      "sha": "3e35a434040a63fe66a6a9d49c007681f28d7479",
+      "authored": "2026-11-18T09:45:03+08:00",
+      "committed": "2026-11-18T09:45:03+08:00",
+      "subject": "Place nonempty comment badges inline and preserve expanded article navigation",
+      "files": [
+        {
+          "path": "docs/article-comments.md",
+          "added": 2,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_reading_text.dart",
+          "added": 156,
+          "deleted": 118,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/workspace_frame.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/article_comments_test.dart",
+          "added": 11,
+          "deleted": 2,
+          "binary": false
+        }
+      ],
+      "lines": 293
+    },
+    {
+      "sha": "58c8a85d5b078956f35c5bb46ad5f11857dca46f",
+      "authored": "2026-11-18T14:42:15+08:00",
+      "committed": "2026-11-18T14:42:15+08:00",
+      "subject": "Anchor comment badges to rendered text and align article pane controls",
+      "files": [
+        {
+          "path": "docs/article-comments.md",
+          "added": 2,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_reading_text.dart",
+          "added": 75,
+          "deleted": 36,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/articles_screen.dart",
+          "added": 21,
+          "deleted": 18,
+          "binary": false
+        },
+        {
+          "path": "test/article_comments_test.dart",
+          "added": 40,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 192
+    },
+    {
+      "sha": "a4d673ae0446bcff9681452135cd1a36ebb99fe9",
+      "authored": "2026-11-18T15:29:32+08:00",
+      "committed": "2026-11-18T15:29:32+08:00",
+      "subject": "Separate paragraph comments into cards and add collapse action",
+      "files": [
+        {
+          "path": "docs/article-comments.md",
+          "added": 2,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_reading_text.dart",
+          "added": 33,
+          "deleted": 20,
+          "binary": false
+        },
+        {
+          "path": "test/article_comments_test.dart",
+          "added": 33,
+          "deleted": 1,
+          "binary": false
+        }
+      ],
+      "lines": 89
+    },
+    {
+      "sha": "e9c191c5853f1870d1c2387b6c2374140140b6f6",
+      "authored": "2026-12-01T14:49:59+08:00",
+      "committed": "2026-12-01T14:49:59+08:00",
+      "subject": "Prepare competition handoff with reproducible builds, system fonts and transparent AI documentation",
+      "files": [
+        {
+          "path": ".gitignore",
+          "added": 17,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "README.md",
+          "added": 84,
+          "deleted": 26,
+          "binary": false
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "assets/dictionary/LICENSE.txt",
+          "added": 21,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "assets/dictionary/SOURCE.md",
+          "added": 6,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "assets/dictionary/difficulty.json.gz",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        },
+        {
+          "path": "assets/dictionary/ecdict.json.gz",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        },
+        {
+          "path": "assets/fonts/msyh.ttf",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        },
+        {
+          "path": "assets/fonts/msyhbd.ttf",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        },
+        {
+          "path": "demo/README.md",
+          "added": 3,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/ai-context-plan.md",
+          "added": 11,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/ai-usage.md",
+          "added": 33,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/architecture.md",
+          "added": 3,
+          "deleted": 196,
+          "binary": false
+        },
+        {
+          "path": "docs/article-comments.md",
+          "added": 3,
+          "deleted": 11,
+          "binary": false
+        },
+        {
+          "path": "docs/article-editor.md",
+          "added": 0,
+          "deleted": 12,
+          "binary": false
+        },
+        {
+          "path": "docs/article-reading-plan.md",
+          "added": 0,
+          "deleted": 234,
+          "binary": false
+        },
+        {
+          "path": "docs/build-and-release.md",
+          "added": 39,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/current-layout.md",
+          "added": 0,
+          "deleted": 20,
+          "binary": false
+        },
+        {
+          "path": "docs/demo-guide.md",
+          "added": 16,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/development-history.md",
+          "added": 78,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/development.md",
+          "added": 85,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/folders-and-usage-links.md",
+          "added": 0,
+          "deleted": 30,
+          "binary": false
+        },
+        {
+          "path": "docs/history/architecture.md",
+          "added": 198,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/history/article-comments.md",
+          "added": 13,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/history/article-editor.md",
+          "added": 12,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/history/article-reading-plan.md",
+          "added": 234,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/history/current-layout.md",
+          "added": 20,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/history/folders-and-usage-links.md",
+          "added": 30,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/history/performance-20261110.md",
+          "added": 49,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/history/release-readiness.md",
+          "added": 64,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/performance-20261110.md",
+          "added": 0,
+          "deleted": 49,
+          "binary": false
+        },
+        {
+          "path": "docs/release-readiness.md",
+          "added": 3,
+          "deleted": 62,
+          "binary": false
+        },
+        {
+          "path": "docs/submission-checklist.md",
+          "added": 22,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "docs/verification.md",
+          "added": 29,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "examples/demo-article.txt",
+          "added": 7,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/app.dart",
+          "added": 37,
+          "deleted": 53,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/interface_preferences.dart",
+          "added": 391,
+          "deleted": 83,
+          "binary": false
+        },
+        {
+          "path": "lib/src/core/reading_position.dart",
+          "added": 108,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/study_repository.dart",
+          "added": 20,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/data/repositories/word_repository.dart",
+          "added": 73,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/daily_task.dart",
+          "added": 28,
+          "deleted": 13,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/learning_service.dart",
+          "added": 7,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/reading_recommender.dart",
+          "added": 52,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/learning/srs.dart",
+          "added": 13,
+          "deleted": 9,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_reading_text.dart",
+          "added": 584,
+          "deleted": 389,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/article_typography.dart",
+          "added": 335,
+          "deleted": 137,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/articles_screen.dart",
+          "added": 1752,
+          "deleted": 844,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/font_settings.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/interface_settings.dart",
+          "added": 48,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/learning_screen.dart",
+          "added": 34,
+          "deleted": 8,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/navigation_editor.dart",
+          "added": 1,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/quiz_components.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/reading_screen.dart",
+          "added": 108,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/stats_screen.dart",
+          "added": 274,
+          "deleted": 79,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/study_components.dart",
+          "added": 13,
+          "deleted": 5,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/vocabulary_screen.dart",
+          "added": 16,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_detail_screen.dart",
+          "added": 21,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_label.dart",
+          "added": 7,
+          "deleted": 5,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/word_table.dart",
+          "added": 28,
+          "deleted": 19,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/wordbooks_screen.dart",
+          "added": 31,
+          "deleted": 31,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/workspace_components.dart",
+          "added": 6,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "lib/src/ui/workspace_frame.dart",
+          "added": 341,
+          "deleted": 225,
+          "binary": false
+        },
+        {
+          "path": "pubspec.lock",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "pubspec.yaml",
+          "added": 3,
+          "deleted": 8,
+          "binary": false
+        },
+        {
+          "path": "qa/reader-focus.png",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        },
+        {
+          "path": "qa/reader-night.png",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        },
+        {
+          "path": "qa/reader-warm.png",
+          "added": 0,
+          "deleted": 0,
+          "binary": true
+        },
+        {
+          "path": "test/activity_entry_points_test.dart",
+          "added": 113,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/article_comments_test.dart",
+          "added": 262,
+          "deleted": 105,
+          "binary": false
+        },
+        {
+          "path": "test/article_editing_regression_test.dart",
+          "added": 299,
+          "deleted": 217,
+          "binary": false
+        },
+        {
+          "path": "test/article_selection_test.dart",
+          "added": 5,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/articles_ui_test.dart",
+          "added": 7,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "test/catalog_features_ui_test.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/competition_reading_test.dart",
+          "added": 62,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/competition_reading_ui_test.dart",
+          "added": 69,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/families_ui_test.dart",
+          "added": 8,
+          "deleted": 4,
+          "binary": false
+        },
+        {
+          "path": "test/folders_usage_links_ui_test.dart",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        },
+        {
+          "path": "test/font_theme_ui_test.dart",
+          "added": 8,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "test/global_upgrade_ui_test.dart",
+          "added": 64,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/ollama_context_test.dart",
+          "added": 61,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/ollama_management_test.dart",
+          "added": 85,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/paragraph_marker_spacing_test.dart",
+          "added": 41,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/reader_comfort_test.dart",
+          "added": 177,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/reader_panel_polish_test.dart",
+          "added": 71,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/reader_selection_regression_test.dart",
+          "added": 178,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "test/reader_sources_v6_ui_test.dart",
+          "added": 6,
+          "deleted": 3,
+          "binary": false
+        },
+        {
+          "path": "test/srs_test.dart",
+          "added": 3,
+          "deleted": 2,
+          "binary": false
+        },
+        {
+          "path": "test/upgrade_features_test.dart",
+          "added": 93,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/README.md",
+          "added": 94,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/dependencies.json",
+          "added": 618,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/android_file_picker.txt",
+          "added": 21,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/archive.txt",
+          "added": 22,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/args.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/async.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/boolean_selector.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/characters.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/clock.txt",
+          "added": 202,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/code_assets.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/collection.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/cross_file.txt",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/crypto.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/dbus.txt",
+          "added": 373,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/dev_build.txt",
+          "added": 24,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/fake_async.txt",
+          "added": 202,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/ffi.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/ffi_leak_tracker.txt",
+          "added": 28,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/file.txt",
+          "added": 26,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/file_picker.txt",
+          "added": 21,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/file_picker_darwin.txt",
+          "added": 21,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/file_picker_linux.txt",
+          "added": 21,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/file_picker_platform_interface.txt",
+          "added": 21,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/file_picker_web.txt",
+          "added": 21,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/flutter.txt",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/flutter_lints.txt",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/flutter_markdown.txt",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/flutter_test.txt",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/flutter_web_plugins.txt",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/glob.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/hooks.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/http.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/http_parser.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/intl.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/jni.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/jni_flutter.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/jni_util.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/leak_tracker.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/leak_tracker_flutter_testing.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/leak_tracker_testing.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/lints.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/logging.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/markdown.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/matcher.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/material_color_utilities.txt",
+          "added": 202,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/material_icons.txt",
+          "added": 393,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/meta.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/native_toolchain_c.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/objective_c.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/package_config.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/path.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/path_provider.txt",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/path_provider_android.txt",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/path_provider_foundation.txt",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/path_provider_linux.txt",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/path_provider_platform_interface.txt",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/path_provider_windows.txt",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/petitparser.txt",
+          "added": 22,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/platform.txt",
+          "added": 26,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/plugin_platform_interface.txt",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/pool.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/process_run.txt",
+          "added": 24,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/pub_semver.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/record_use.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/sky_engine.txt",
+          "added": 29844,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/source_span.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/sqflite.txt",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/sqflite_android.txt",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/sqflite_common.txt",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/sqflite_common_ffi.txt",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/sqflite_common_ffi_web.txt",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/sqflite_darwin.txt",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/sqflite_platform_interface.txt",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/sqlite3.txt",
+          "added": 21,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/sqlite3_flutter_libs.txt",
+          "added": 21,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/stack_trace.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/stream_channel.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/string_scanner.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/synchronized.txt",
+          "added": 21,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/term_glyph.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/test_api.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/typed_data.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/vector_math.txt",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/vm_service.txt",
+          "added": 27,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/web.txt",
+          "added": 26,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/win32.txt",
+          "added": 28,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/windows_file_picker.txt",
+          "added": 21,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/xdg_directories.txt",
+          "added": 25,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/xml.txt",
+          "added": 22,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "third_party/licenses/yaml.txt",
+          "added": 20,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "tools/build_windows.ps1",
+          "added": 22,
+          "deleted": 9,
+          "binary": false
+        },
+        {
+          "path": "tools/collect_licenses.py",
+          "added": 58,
+          "deleted": 0,
+          "binary": false
+        },
+        {
+          "path": "tools/package_windows.ps1",
+          "added": 31,
+          "deleted": 0,
+          "binary": false
+        }
+      ],
+      "lines": 44079
+    },
+    {
+      "sha": "7c3ac271fd085c0f14f7fbbec56859d9c3ea3dda",
+      "authored": "2026-12-01T14:52:26+08:00",
+      "committed": "2026-12-01T14:52:26+08:00",
+      "subject": "Record existing artwork provenance from development history",
+      "files": [
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "added": 1,
+          "deleted": 1,
+          "binary": false
+        }
+      ],
+      "lines": 2
+    }
+  ],
+  "files": [
+    {
+      "path": "lib/main.dart",
+      "lines": 33,
+      "imports": [
+        "package:flutter/material.dart",
+        "src/app.dart",
+        "src/core/services.dart",
+        "src/core/data_profile.dart",
+        "src/ui/data_profile_picker.dart"
+      ],
+      "classes": 0,
+      "services_refs": 1,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/app.dart",
+      "lines": 416,
+      "imports": [
+        "ui/app_select.dart",
+        "ui/interface_settings.dart",
+        "ui/articles_screen.dart",
+        "dart:async",
+        "package:flutter/material.dart",
+        "package:flutter/services.dart",
+        "ui/workspace_page.dart",
+        "ui/dialog_submit.dart",
+        "core/services.dart",
+        "ui/data_screen.dart",
+        "ui/home_screen.dart",
+        "ui/families_screen.dart",
+        "ui/learning_screen.dart",
+        "ui/recycle_bin_screen.dart",
+        "ui/reading_screen.dart",
+        "ui/stats_screen.dart",
+        "ui/vocabulary_screen.dart",
+        "ui/wordbooks_screen.dart",
+        "ui/workspace_frame.dart"
+      ],
+      "classes": 3,
+      "services_refs": 14,
+      "db_calls": 2
+    },
+    {
+      "path": "lib/src/core/concise_gloss.dart",
+      "lines": 74,
+      "imports": [
+        "../data/models.dart"
+      ],
+      "classes": 0,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/core/data_profile.dart",
+      "lines": 51,
+      "imports": [
+        "dart:io",
+        "package:path/path.dart",
+        "package:sqflite/sqflite.dart"
+      ],
+      "classes": 2,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/core/definition_parts.dart",
+      "lines": 45,
+      "imports": [
+        "../data/models.dart"
+      ],
+      "classes": 0,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/core/ids.dart",
+      "lines": 15,
+      "imports": [
+        "dart:math"
+      ],
+      "classes": 0,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/core/interface_preferences.dart",
+      "lines": 603,
+      "imports": [
+        "package:flutter/material.dart",
+        "dart:convert",
+        "package:flutter/foundation.dart",
+        "package:flutter/services.dart",
+        "package:sqflite/sqflite.dart"
+      ],
+      "classes": 3,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/core/navigation_order.dart",
+      "lines": 47,
+      "imports": [
+        "dart:convert",
+        "package:flutter/foundation.dart",
+        "package:sqflite/sqflite.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/core/performance_probe.dart",
+      "lines": 61,
+      "imports": [
+        "dart:ui",
+        "dart:async",
+        "dart:developer",
+        "package:flutter/material.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/core/reading_position.dart",
+      "lines": 131,
+      "imports": [
+        "dart:convert",
+        "package:flutter/services.dart",
+        "package:archive/archive.dart",
+        "word_forms.dart",
+        "package:sqflite/sqflite.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 1
+    },
+    {
+      "path": "lib/src/core/search_query.dart",
+      "lines": 31,
+      "imports": [],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/core/services.dart",
+      "lines": 159,
+      "imports": [
+        "performance_probe.dart",
+        "package:sqflite_common/sqflite_logger.dart",
+        "../data/repositories/catalog_folder_repository.dart",
+        "../data/repositories/usage_word_links_repository.dart",
+        "../data/repositories/article_formatting_repository.dart",
+        "interface_preferences.dart",
+        "navigation_order.dart",
+        "../data/repositories/article_links_repository.dart",
+        "word_marks.dart",
+        "../data/repositories/article_repository.dart",
+        "dart:io",
+        "data_profile.dart",
+        "package:flutter/foundation.dart",
+        "package:path/path.dart",
+        "package:path_provider/path_provider.dart",
+        "package:sqflite/sqflite.dart",
+        "package:sqflite_common_ffi/sqflite_ffi.dart",
+        "package:sqflite_common_ffi_web/sqflite_ffi_web.dart",
+        "../data/database.dart",
+        "../data/repositories/relation_repository.dart",
+        "../data/repositories/study_repository.dart",
+        "../data/repositories/word_repository.dart",
+        "../data/repositories/wordbook_repository.dart",
+        "../import_export/backup.dart",
+        "../import_export/markdown_exporter.dart",
+        "../import_export/wordbook_importer.dart",
+        "../learning/learning_service.dart",
+        "../learning/stats_service.dart",
+        "../sync/sync_service.dart"
+      ],
+      "classes": 1,
+      "services_refs": 1,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/core/usage_markdown.dart",
+      "lines": 50,
+      "imports": [],
+      "classes": 0,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/core/wiki_links.dart",
+      "lines": 22,
+      "imports": [],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/core/windows_speech.dart",
+      "lines": 42,
+      "imports": [
+        "dart:io",
+        "package:flutter/foundation.dart"
+      ],
+      "classes": 0,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/core/word_detail_notes.dart",
+      "lines": 8,
+      "imports": [],
+      "classes": 0,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/core/word_forms.dart",
+      "lines": 91,
+      "imports": [
+        "dart:convert",
+        "package:flutter/services.dart",
+        "package:sqflite/sqflite.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 1
+    },
+    {
+      "path": "lib/src/core/word_marks.dart",
+      "lines": 50,
+      "imports": [
+        "dart:async",
+        "package:flutter/foundation.dart",
+        "package:sqflite/sqflite.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 3
+    },
+    {
+      "path": "lib/src/data/article_events.dart",
+      "lines": 6,
+      "imports": [
+        "package:flutter/foundation.dart"
+      ],
+      "classes": 0,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/data/catalog_preferences.dart",
+      "lines": 70,
+      "imports": [
+        "dart:convert",
+        "package:sqflite/sqflite.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 1
+    },
+    {
+      "path": "lib/src/data/database.dart",
+      "lines": 54,
+      "imports": [
+        "package:path/path.dart",
+        "package:sqflite/sqflite.dart",
+        "schema.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/data/family_catalog.dart",
+      "lines": 114,
+      "imports": [
+        "package:sqflite/sqflite.dart",
+        "models.dart",
+        "../learning/word_mastery.dart"
+      ],
+      "classes": 2,
+      "services_refs": 0,
+      "db_calls": 9
+    },
+    {
+      "path": "lib/src/data/models.dart",
+      "lines": 692,
+      "imports": [],
+      "classes": 19,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/data/schema.dart",
+      "lines": 358,
+      "imports": [],
+      "classes": 0,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/data/text_ranges.dart",
+      "lines": 91,
+      "imports": [
+        "package:sqflite/sqflite.dart"
+      ],
+      "classes": 0,
+      "services_refs": 0,
+      "db_calls": 2
+    },
+    {
+      "path": "lib/src/import_export/backup.dart",
+      "lines": 243,
+      "imports": [
+        "dart:convert",
+        "dart:io",
+        "package:path/path.dart",
+        "package:sqflite/sqflite.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 7
+    },
+    {
+      "path": "lib/src/import_export/cet4_sample.dart",
+      "lines": 43,
+      "imports": [],
+      "classes": 0,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/import_export/cet6_sample.dart",
+      "lines": 43,
+      "imports": [],
+      "classes": 0,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/import_export/markdown_exporter.dart",
+      "lines": 220,
+      "imports": [
+        "package:sqflite/sqflite.dart",
+        "../core/wiki_links.dart",
+        "../data/models.dart",
+        "../data/repositories/relation_repository.dart",
+        "../data/repositories/word_repository.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 3
+    },
+    {
+      "path": "lib/src/import_export/markdown_importer.dart",
+      "lines": 126,
+      "imports": [
+        "../core/ids.dart",
+        "../data/models.dart",
+        "../data/repositories/word_repository.dart",
+        "../data/repositories/wordbook_repository.dart"
+      ],
+      "classes": 3,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/import_export/wordbook_importer.dart",
+      "lines": 675,
+      "imports": [
+        "dart:convert",
+        "package:flutter/services.dart",
+        "../core/ids.dart",
+        "../data/models.dart",
+        "../data/repositories/relation_repository.dart",
+        "../data/repositories/study_repository.dart",
+        "../data/repositories/word_repository.dart",
+        "../data/repositories/wordbook_repository.dart",
+        "cet4_sample.dart",
+        "cet6_sample.dart"
+      ],
+      "classes": 4,
+      "services_refs": 0,
+      "db_calls": 2
+    },
+    {
+      "path": "lib/src/learning/daily_task.dart",
+      "lines": 109,
+      "imports": [
+        "package:sqflite/sqflite.dart",
+        "../core/ids.dart",
+        "../data/models.dart",
+        "../data/repositories/study_repository.dart",
+        "../data/repositories/word_repository.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 3
+    },
+    {
+      "path": "lib/src/learning/learning_service.dart",
+      "lines": 419,
+      "imports": [
+        "dart:convert",
+        "package:sqflite/sqflite.dart",
+        "../core/ids.dart",
+        "../data/models.dart",
+        "../data/repositories/study_repository.dart",
+        "../data/repositories/word_repository.dart",
+        "daily_task.dart",
+        "quiz.dart",
+        "srs.dart"
+      ],
+      "classes": 3,
+      "services_refs": 0,
+      "db_calls": 9
+    },
+    {
+      "path": "lib/src/learning/quiz.dart",
+      "lines": 86,
+      "imports": [
+        "dart:math"
+      ],
+      "classes": 4,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/learning/reading_recommender.dart",
+      "lines": 222,
+      "imports": [
+        "dart:convert",
+        "package:http/http.dart",
+        "../core/ids.dart",
+        "reading_vocabulary.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/learning/reading_vocabulary.dart",
+      "lines": 86,
+      "imports": [
+        "../core/ids.dart",
+        "../data/models.dart",
+        "../data/repositories/word_repository.dart"
+      ],
+      "classes": 2,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/learning/review_projection.dart",
+      "lines": 27,
+      "imports": [
+        "srs.dart"
+      ],
+      "classes": 0,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/learning/srs.dart",
+      "lines": 125,
+      "imports": [
+        "dart:convert",
+        "dart:math"
+      ],
+      "classes": 3,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/learning/stats.dart",
+      "lines": 61,
+      "imports": [
+        "../data/models.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/learning/stats_service.dart",
+      "lines": 232,
+      "imports": [
+        "package:sqflite/sqflite.dart"
+      ],
+      "classes": 4,
+      "services_refs": 0,
+      "db_calls": 5
+    },
+    {
+      "path": "lib/src/learning/word_mastery.dart",
+      "lines": 40,
+      "imports": [
+        "package:sqflite/sqflite.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 1
+    },
+    {
+      "path": "lib/src/sync/sync_engine.dart",
+      "lines": 193,
+      "imports": [
+        "dart:convert",
+        "package:sqflite/sqflite.dart",
+        "../core/ids.dart",
+        "../data/models.dart",
+        "transports/sync_transport.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 17
+    },
+    {
+      "path": "lib/src/sync/sync_service.dart",
+      "lines": 151,
+      "imports": [
+        "dart:convert",
+        "package:flutter/foundation.dart",
+        "package:sqflite/sqflite.dart",
+        "sync_engine.dart",
+        "transports/sync_transport.dart",
+        "transports/webdav_transport.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 3
+    },
+    {
+      "path": "lib/src/ui/add_word_dialog.dart",
+      "lines": 510,
+      "imports": [
+        "part_of_speech.dart",
+        "package:flutter/material.dart",
+        "package:flutter/services.dart",
+        "../core/ids.dart",
+        "../core/services.dart",
+        "../data/models.dart",
+        "meaning_source.dart",
+        "../core/definition_parts.dart"
+      ],
+      "classes": 3,
+      "services_refs": 14,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/app_select.dart",
+      "lines": 77,
+      "imports": [
+        "package:flutter/material.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/articles_screen.dart",
+      "lines": 2636,
+      "imports": [
+        "package:http/http.dart",
+        "../learning/reading_recommender.dart",
+        "dart:ui",
+        "../core/performance_probe.dart",
+        "selection_menu.dart",
+        "usage_input_dialog.dart",
+        "../core/reading_position.dart",
+        "part_of_speech.dart",
+        "workspace_components.dart",
+        "package:sqflite/sqflite.dart",
+        "dart:async",
+        "package:flutter/services.dart",
+        "package:flutter/material.dart",
+        "package:flutter_markdown/flutter_markdown.dart",
+        "../core/services.dart",
+        "../data/article_events.dart",
+        "../data/models.dart",
+        "../data/repositories/article_repository.dart",
+        "article_focus.dart",
+        "article_actions.dart",
+        "article_reading_text.dart",
+        "article_typography.dart",
+        "panel_toggle_icon.dart",
+        "font_settings.dart",
+        "app_select.dart",
+        "../core/concise_gloss.dart",
+        "navigation_editor.dart",
+        "../core/interface_preferences.dart",
+        "word_label.dart",
+        "word_detail_screen.dart"
+      ],
+      "classes": 2,
+      "services_refs": 38,
+      "db_calls": 6
+    },
+    {
+      "path": "lib/src/ui/article_actions.dart",
+      "lines": 470,
+      "imports": [
+        "selection_menu.dart",
+        "../core/word_forms.dart",
+        "dart:async",
+        "package:flutter/material.dart",
+        "package:flutter/services.dart",
+        "../core/services.dart",
+        "../core/ids.dart",
+        "../data/models.dart",
+        "../data/article_events.dart",
+        "../data/repositories/article_repository.dart",
+        "add_word_dialog.dart",
+        "articles_screen.dart",
+        "word_label.dart"
+      ],
+      "classes": 3,
+      "services_refs": 12,
+      "db_calls": 1
+    },
+    {
+      "path": "lib/src/ui/article_focus.dart",
+      "lines": 3,
+      "imports": [
+        "package:flutter/foundation.dart"
+      ],
+      "classes": 0,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/article_reading_text.dart",
+      "lines": 730,
+      "imports": [
+        "dart:ui",
+        "../core/services.dart",
+        "../core/ids.dart",
+        "selection_menu.dart",
+        "package:flutter/gestures.dart",
+        "package:flutter/material.dart",
+        "package:flutter/services.dart",
+        "article_typography.dart"
+      ],
+      "classes": 4,
+      "services_refs": 4,
+      "db_calls": 4
+    },
+    {
+      "path": "lib/src/ui/article_typography.dart",
+      "lines": 540,
+      "imports": [
+        "../core/interface_preferences.dart",
+        "package:flutter/material.dart",
+        "package:flutter/gestures.dart",
+        "../data/text_ranges.dart"
+      ],
+      "classes": 6,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/dashboard_components.dart",
+      "lines": 210,
+      "imports": [
+        "package:flutter/material.dart"
+      ],
+      "classes": 5,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/data_profile_picker.dart",
+      "lines": 78,
+      "imports": [
+        "package:flutter/material.dart",
+        "../core/data_profile.dart",
+        "../core/services.dart",
+        "../app.dart"
+      ],
+      "classes": 2,
+      "services_refs": 1,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/data_screen.dart",
+      "lines": 397,
+      "imports": [
+        "dart:convert",
+        "dart:io",
+        "dart:typed_data",
+        "package:file_picker/file_picker.dart",
+        "package:flutter/foundation.dart",
+        "package:flutter/material.dart",
+        "package:path/path.dart",
+        "workspace_page.dart",
+        "../core/services.dart",
+        "../import_export/markdown_importer.dart",
+        "markdown_export_action.dart"
+      ],
+      "classes": 2,
+      "services_refs": 17,
+      "db_calls": 2
+    },
+    {
+      "path": "lib/src/ui/dialog_submit.dart",
+      "lines": 69,
+      "imports": [
+        "package:flutter/material.dart",
+        "package:flutter/services.dart"
+      ],
+      "classes": 2,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/dictionary_mapping_dialog.dart",
+      "lines": 121,
+      "imports": [
+        "package:flutter/material.dart",
+        "../import_export/wordbook_importer.dart"
+      ],
+      "classes": 0,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/families_screen.dart",
+      "lines": 423,
+      "imports": [
+        "word_label.dart",
+        "unclassified_words_screen.dart",
+        "app_select.dart",
+        "package:flutter/material.dart",
+        "../core/services.dart",
+        "../data/models.dart",
+        "../data/family_catalog.dart",
+        "../learning/word_mastery.dart",
+        "workspace_page.dart",
+        "word_detail_screen.dart",
+        "word_table.dart"
+      ],
+      "classes": 4,
+      "services_refs": 6,
+      "db_calls": 4
+    },
+    {
+      "path": "lib/src/ui/font_settings.dart",
+      "lines": 140,
+      "imports": [
+        "package:flutter/material.dart",
+        "../core/interface_preferences.dart",
+        "../core/services.dart"
+      ],
+      "classes": 1,
+      "services_refs": 2,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/home_screen.dart",
+      "lines": 537,
+      "imports": [
+        "../core/performance_probe.dart",
+        "navigation_editor.dart",
+        "word_label.dart",
+        "recent_words_screen.dart",
+        "dart:convert",
+        "package:flutter/material.dart",
+        "package:flutter/services.dart",
+        "../core/services.dart",
+        "../data/models.dart",
+        "../data/repositories/word_repository.dart",
+        "../learning/stats.dart",
+        "add_word_dialog.dart",
+        "learning_screen.dart",
+        "word_detail_screen.dart",
+        "vocabulary_screen.dart",
+        "dashboard_components.dart",
+        "workspace_frame.dart",
+        "workspace_components.dart"
+      ],
+      "classes": 3,
+      "services_refs": 13,
+      "db_calls": 8
+    },
+    {
+      "path": "lib/src/ui/interface_settings.dart",
+      "lines": 352,
+      "imports": [
+        "dart:math",
+        "package:flutter/material.dart",
+        "package:flutter/services.dart",
+        "../core/services.dart",
+        "font_settings.dart",
+        "meaning_source.dart",
+        "search_alias_settings.dart",
+        "../core/interface_preferences.dart"
+      ],
+      "classes": 2,
+      "services_refs": 13,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/learning_screen.dart",
+      "lines": 1501,
+      "imports": [
+        "../core/performance_probe.dart",
+        "part_of_speech.dart",
+        "word_label.dart",
+        "review_plan_screen.dart",
+        "package:flutter/material.dart",
+        "package:flutter/services.dart",
+        "../core/windows_speech.dart",
+        "workspace_page.dart",
+        "study_components.dart",
+        "quiz_setup_screen.dart",
+        "quiz_components.dart",
+        "../learning/stats_service.dart",
+        "../core/services.dart",
+        "word_detail_screen.dart",
+        "quiz_history_screen.dart",
+        "../data/models.dart",
+        "../learning/learning_service.dart",
+        "../learning/quiz.dart",
+        "../learning/srs.dart"
+      ],
+      "classes": 12,
+      "services_refs": 47,
+      "db_calls": 4
+    },
+    {
+      "path": "lib/src/ui/markdown_export_action.dart",
+      "lines": 81,
+      "imports": [
+        "dart:convert",
+        "dart:io",
+        "dart:typed_data",
+        "package:archive/archive.dart",
+        "package:file_picker/file_picker.dart",
+        "package:flutter/foundation.dart",
+        "package:flutter/material.dart",
+        "package:path/path.dart",
+        "../core/services.dart",
+        "../data/models.dart"
+      ],
+      "classes": 0,
+      "services_refs": 2,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/meaning_source.dart",
+      "lines": 123,
+      "imports": [
+        "part_of_speech.dart",
+        "package:flutter/material.dart",
+        "../core/services.dart",
+        "../core/definition_parts.dart",
+        "../data/models.dart"
+      ],
+      "classes": 2,
+      "services_refs": 5,
+      "db_calls": 2
+    },
+    {
+      "path": "lib/src/ui/navigation_editor.dart",
+      "lines": 119,
+      "imports": [
+        "package:flutter/material.dart",
+        "../core/services.dart"
+      ],
+      "classes": 1,
+      "services_refs": 5,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/panel_toggle_icon.dart",
+      "lines": 44,
+      "imports": [
+        "package:flutter/material.dart"
+      ],
+      "classes": 2,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/part_of_speech.dart",
+      "lines": 54,
+      "imports": [
+        "package:flutter/material.dart"
+      ],
+      "classes": 2,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/quiz_components.dart",
+      "lines": 180,
+      "imports": [
+        "part_of_speech.dart",
+        "package:flutter/material.dart"
+      ],
+      "classes": 3,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/quiz_history_screen.dart",
+      "lines": 105,
+      "imports": [
+        "word_label.dart",
+        "dart:convert",
+        "package:flutter/material.dart",
+        "workspace_page.dart",
+        "../core/services.dart"
+      ],
+      "classes": 2,
+      "services_refs": 2,
+      "db_calls": 2
+    },
+    {
+      "path": "lib/src/ui/quiz_setup_screen.dart",
+      "lines": 162,
+      "imports": [
+        "package:flutter/material.dart",
+        "../core/services.dart",
+        "../data/models.dart",
+        "learning_screen.dart",
+        "workspace_page.dart"
+      ],
+      "classes": 2,
+      "services_refs": 10,
+      "db_calls": 2
+    },
+    {
+      "path": "lib/src/ui/reading_screen.dart",
+      "lines": 622,
+      "imports": [
+        "package:flutter/material.dart",
+        "package:flutter/services.dart",
+        "package:http/http.dart",
+        "workspace_page.dart",
+        "study_components.dart",
+        "../core/services.dart",
+        "../data/models.dart",
+        "../learning/reading_recommender.dart",
+        "../learning/reading_vocabulary.dart"
+      ],
+      "classes": 4,
+      "services_refs": 8,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/recent_words_screen.dart",
+      "lines": 63,
+      "imports": [
+        "word_label.dart",
+        "workspace_page.dart",
+        "../data/repositories/word_repository.dart",
+        "package:flutter/material.dart",
+        "../core/services.dart",
+        "../data/models.dart",
+        "word_detail_screen.dart"
+      ],
+      "classes": 2,
+      "services_refs": 1,
+      "db_calls": 1
+    },
+    {
+      "path": "lib/src/ui/recycle_bin_screen.dart",
+      "lines": 143,
+      "imports": [
+        "word_label.dart",
+        "package:flutter/material.dart",
+        "workspace_page.dart",
+        "../core/services.dart",
+        "../data/models.dart"
+      ],
+      "classes": 2,
+      "services_refs": 4,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/review_plan_screen.dart",
+      "lines": 372,
+      "imports": [
+        "word_label.dart",
+        "dart:math",
+        "package:flutter/material.dart",
+        "../learning/srs.dart",
+        "../learning/review_projection.dart",
+        "workspace_page.dart",
+        "study_components.dart",
+        "../core/services.dart"
+      ],
+      "classes": 3,
+      "services_refs": 1,
+      "db_calls": 1
+    },
+    {
+      "path": "lib/src/ui/search_alias_settings.dart",
+      "lines": 112,
+      "imports": [
+        "package:flutter/material.dart",
+        "../core/services.dart",
+        "../core/search_query.dart"
+      ],
+      "classes": 1,
+      "services_refs": 3,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/selection_menu.dart",
+      "lines": 30,
+      "imports": [
+        "package:flutter/foundation.dart",
+        "package:flutter/material.dart"
+      ],
+      "classes": 0,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/stats_screen.dart",
+      "lines": 824,
+      "imports": [
+        "learning_screen.dart",
+        "quiz_history_screen.dart",
+        "recent_words_screen.dart",
+        "../core/performance_probe.dart",
+        "app_select.dart",
+        "word_label.dart",
+        "package:flutter/material.dart",
+        "workspace_page.dart",
+        "review_plan_screen.dart",
+        "../core/services.dart",
+        "../core/reading_position.dart",
+        "../data/models.dart",
+        "../learning/stats_service.dart"
+      ],
+      "classes": 4,
+      "services_refs": 4,
+      "db_calls": 3
+    },
+    {
+      "path": "lib/src/ui/study_components.dart",
+      "lines": 195,
+      "imports": [
+        "package:flutter/material.dart"
+      ],
+      "classes": 3,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/sync_screen.dart",
+      "lines": 186,
+      "imports": [
+        "package:flutter/material.dart",
+        "workspace_page.dart",
+        "../core/services.dart",
+        "../sync/sync_service.dart"
+      ],
+      "classes": 2,
+      "services_refs": 6,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/theme_colors.dart",
+      "lines": 5,
+      "imports": [
+        "package:flutter/material.dart"
+      ],
+      "classes": 0,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/unclassified_words_screen.dart",
+      "lines": 121,
+      "imports": [
+        "package:flutter/material.dart",
+        "../core/services.dart",
+        "../data/models.dart",
+        "workspace_page.dart",
+        "word_detail_screen.dart",
+        "word_table.dart"
+      ],
+      "classes": 2,
+      "services_refs": 1,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/usage_editing_controller.dart",
+      "lines": 41,
+      "imports": [
+        "package:flutter/material.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/usage_input_dialog.dart",
+      "lines": 65,
+      "imports": [
+        "package:flutter/material.dart",
+        "package:flutter/services.dart"
+      ],
+      "classes": 2,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/usage_linked_text.dart",
+      "lines": 125,
+      "imports": [
+        "package:flutter_markdown/flutter_markdown.dart",
+        "../core/usage_markdown.dart",
+        "package:flutter/material.dart",
+        "package:flutter/services.dart",
+        "../core/services.dart",
+        "../data/article_events.dart",
+        "../data/models.dart",
+        "article_actions.dart"
+      ],
+      "classes": 2,
+      "services_refs": 3,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/usage_word_links.dart",
+      "lines": 276,
+      "imports": [
+        "package:flutter/material.dart",
+        "../core/services.dart",
+        "../data/models.dart",
+        "../data/article_events.dart",
+        "article_actions.dart"
+      ],
+      "classes": 5,
+      "services_refs": 7,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/vocabulary_screen.dart",
+      "lines": 1104,
+      "imports": [
+        "recent_words_screen.dart",
+        "../core/performance_probe.dart",
+        "dart:async",
+        "../core/reading_position.dart",
+        "word_label.dart",
+        "dart:convert",
+        "package:flutter/material.dart",
+        "package:flutter/services.dart",
+        "workspace_page.dart",
+        "../core/services.dart",
+        "../data/models.dart",
+        "../domain/sorting/sort_service.dart",
+        "../domain/sorting/saved_views.dart",
+        "word_detail_screen.dart",
+        "word_table.dart"
+      ],
+      "classes": 3,
+      "services_refs": 21,
+      "db_calls": 9
+    },
+    {
+      "path": "lib/src/ui/wordbooks_screen.dart",
+      "lines": 1501,
+      "imports": [
+        "../core/performance_probe.dart",
+        "navigation_editor.dart",
+        "panel_toggle_icon.dart",
+        "workspace_frame.dart",
+        "word_label.dart",
+        "../data/catalog_preferences.dart",
+        "word_table.dart",
+        "dart:convert",
+        "package:file_picker/file_picker.dart",
+        "package:flutter/material.dart",
+        "workspace_page.dart",
+        "../core/services.dart",
+        "../data/models.dart",
+        "../import_export/wordbook_importer.dart",
+        "dictionary_mapping_dialog.dart",
+        "word_detail_screen.dart",
+        "markdown_export_action.dart"
+      ],
+      "classes": 9,
+      "services_refs": 34,
+      "db_calls": 4
+    },
+    {
+      "path": "lib/src/ui/word_detail_screen.dart",
+      "lines": 2642,
+      "imports": [
+        "../core/performance_probe.dart",
+        "usage_word_links.dart",
+        "panel_toggle_icon.dart",
+        "navigation_editor.dart",
+        "part_of_speech.dart",
+        "usage_editing_controller.dart",
+        "../data/article_events.dart",
+        "theme_colors.dart",
+        "meaning_source.dart",
+        "usage_linked_text.dart",
+        "../core/definition_parts.dart",
+        "package:flutter/services.dart",
+        "article_actions.dart",
+        "word_label.dart",
+        "../data/family_catalog.dart",
+        "../learning/word_mastery.dart",
+        "dart:async",
+        "package:flutter/material.dart",
+        "package:flutter_markdown/flutter_markdown.dart",
+        "workspace_page.dart",
+        "../core/ids.dart",
+        "../core/word_detail_notes.dart",
+        "../core/wiki_links.dart",
+        "../core/services.dart",
+        "../core/windows_speech.dart",
+        "../data/models.dart",
+        "add_word_dialog.dart",
+        "markdown_export_action.dart"
+      ],
+      "classes": 2,
+      "services_refs": 100,
+      "db_calls": 8
+    },
+    {
+      "path": "lib/src/ui/word_label.dart",
+      "lines": 70,
+      "imports": [
+        "package:flutter/material.dart",
+        "../core/services.dart"
+      ],
+      "classes": 2,
+      "services_refs": 11,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/word_table.dart",
+      "lines": 253,
+      "imports": [
+        "../core/definition_parts.dart",
+        "word_label.dart",
+        "part_of_speech.dart",
+        "dart:math",
+        "package:flutter/material.dart",
+        "../core/services.dart",
+        "../data/models.dart"
+      ],
+      "classes": 5,
+      "services_refs": 5,
+      "db_calls": 2
+    },
+    {
+      "path": "lib/src/ui/workspace_components.dart",
+      "lines": 125,
+      "imports": [
+        "package:flutter/material.dart"
+      ],
+      "classes": 5,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/workspace_frame.dart",
+      "lines": 624,
+      "imports": [
+        "../core/performance_probe.dart",
+        "navigation_editor.dart",
+        "panel_toggle_icon.dart",
+        "word_label.dart",
+        "article_focus.dart",
+        "dart:async",
+        "package:flutter/material.dart",
+        "package:flutter/services.dart",
+        "../core/services.dart",
+        "../data/models.dart",
+        "word_detail_screen.dart"
+      ],
+      "classes": 5,
+      "services_refs": 8,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/ui/workspace_page.dart",
+      "lines": 275,
+      "imports": [
+        "navigation_editor.dart",
+        "panel_toggle_icon.dart",
+        "theme_colors.dart",
+        "package:flutter/material.dart",
+        "study_components.dart",
+        "workspace_components.dart",
+        "workspace_components.dart"
+      ],
+      "classes": 2,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/sync/transports/directory_transport.dart",
+      "lines": 39,
+      "imports": [
+        "dart:io",
+        "sync_transport.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/sync/transports/sync_transport.dart",
+      "lines": 17,
+      "imports": [],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/sync/transports/webdav_transport.dart",
+      "lines": 86,
+      "imports": [
+        "dart:convert",
+        "package:http/http.dart",
+        "sync_transport.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/domain/search/search_service.dart",
+      "lines": 51,
+      "imports": [
+        "package:sqflite/sqflite.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 1
+    },
+    {
+      "path": "lib/src/domain/sorting/saved_views.dart",
+      "lines": 44,
+      "imports": [
+        "dart:convert",
+        "package:sqflite/sqflite.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 3
+    },
+    {
+      "path": "lib/src/domain/sorting/sort_service.dart",
+      "lines": 42,
+      "imports": [
+        "../../data/models.dart"
+      ],
+      "classes": 2,
+      "services_refs": 0,
+      "db_calls": 0
+    },
+    {
+      "path": "lib/src/data/repositories/article_formatting_repository.dart",
+      "lines": 88,
+      "imports": [
+        "package:sqflite/sqflite.dart",
+        "../../core/ids.dart",
+        "../../core/interface_preferences.dart",
+        "../article_events.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 2
+    },
+    {
+      "path": "lib/src/data/repositories/article_links_repository.dart",
+      "lines": 539,
+      "imports": [
+        "package:sqflite/sqflite.dart",
+        "../../core/ids.dart",
+        "../../core/word_detail_notes.dart",
+        "../article_events.dart",
+        "../text_ranges.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 18
+    },
+    {
+      "path": "lib/src/data/repositories/article_repository.dart",
+      "lines": 221,
+      "imports": [
+        "../text_ranges.dart",
+        "../article_events.dart",
+        "package:sqflite/sqflite.dart",
+        "../../core/ids.dart"
+      ],
+      "classes": 4,
+      "services_refs": 0,
+      "db_calls": 4
+    },
+    {
+      "path": "lib/src/data/repositories/catalog_folder_repository.dart",
+      "lines": 67,
+      "imports": [
+        "package:sqflite/sqflite.dart",
+        "../../core/ids.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 6
+    },
+    {
+      "path": "lib/src/data/repositories/relation_repository.dart",
+      "lines": 438,
+      "imports": [
+        "../text_ranges.dart",
+        "../article_events.dart",
+        "package:sqflite/sqflite.dart",
+        "../../core/ids.dart",
+        "../../sync/sync_engine.dart",
+        "../models.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 32
+    },
+    {
+      "path": "lib/src/data/repositories/study_repository.dart",
+      "lines": 175,
+      "imports": [
+        "package:sqflite/sqflite.dart",
+        "../../core/ids.dart",
+        "../../sync/sync_engine.dart",
+        "../models.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 19
+    },
+    {
+      "path": "lib/src/data/repositories/usage_word_links_repository.dart",
+      "lines": 61,
+      "imports": [
+        "package:sqflite/sqflite.dart",
+        "word_repository.dart",
+        "../article_events.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 5
+    },
+    {
+      "path": "lib/src/data/repositories/wordbook_repository.dart",
+      "lines": 223,
+      "imports": [
+        "package:sqflite/sqflite.dart",
+        "../../core/ids.dart",
+        "../../sync/sync_engine.dart",
+        "../models.dart",
+        "word_repository.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 20
+    },
+    {
+      "path": "lib/src/data/repositories/word_repository.dart",
+      "lines": 724,
+      "imports": [
+        "dart:convert",
+        "package:archive/archive.dart",
+        "package:flutter/foundation.dart",
+        "../text_ranges.dart",
+        "../article_events.dart",
+        "package:sqflite/sqflite.dart",
+        "../../core/ids.dart",
+        "../../core/search_query.dart",
+        "../../core/word_forms.dart",
+        "package:flutter/services.dart",
+        "../../core/wiki_links.dart",
+        "../../sync/sync_engine.dart",
+        "../models.dart"
+      ],
+      "classes": 1,
+      "services_refs": 0,
+      "db_calls": 39
+    }
+  ],
+  "hotspots": [
+    {
+      "path": "third_party/licenses/sky_engine.txt",
+      "churn": 29844,
+      "touches": 1
+    },
+    {
+      "path": "lib/src/ui/word_detail_screen.dart",
+      "churn": 6338,
+      "touches": 30
+    },
+    {
+      "path": "lib/src/ui/articles_screen.dart",
+      "churn": 5672,
+      "touches": 19
+    },
+    {
+      "path": "assets/wordbooks/cet6.json",
+      "churn": 5373,
+      "touches": 1
+    },
+    {
+      "path": "assets/wordbooks/cet4.json",
+      "churn": 3817,
+      "touches": 1
+    },
+    {
+      "path": "lib/src/ui/wordbooks_screen.dart",
+      "churn": 3187,
+      "touches": 13
+    },
+    {
+      "path": "lib/src/ui/learning_screen.dart",
+      "churn": 2579,
+      "touches": 16
+    },
+    {
+      "path": "lib/src/ui/vocabulary_screen.dart",
+      "churn": 2352,
+      "touches": 19
+    },
+    {
+      "path": "lib/src/ui/article_reading_text.dart",
+      "churn": 2126,
+      "touches": 13
+    },
+    {
+      "path": "lib/src/ui/workspace_frame.dart",
+      "churn": 1852,
+      "touches": 12
+    },
+    {
+      "path": "lib/src/ui/stats_screen.dart",
+      "churn": 1358,
+      "touches": 10
+    },
+    {
+      "path": "lib/src/ui/article_typography.dart",
+      "churn": 1170,
+      "touches": 7
+    },
+    {
+      "path": "lib/src/ui/home_screen.dart",
+      "churn": 945,
+      "touches": 18
+    },
+    {
+      "path": "lib/src/data/repositories/word_repository.dart",
+      "churn": 892,
+      "touches": 14
+    },
+    {
+      "path": "lib/src/ui/add_word_dialog.dart",
+      "churn": 866,
+      "touches": 11
+    },
+    {
+      "path": "test/article_editing_regression_test.dart",
+      "churn": 860,
+      "touches": 5
+    },
+    {
+      "path": "lib/src/core/interface_preferences.dart",
+      "churn": 783,
+      "touches": 5
+    },
+    {
+      "path": "lib/src/app.dart",
+      "churn": 770,
+      "touches": 20
+    },
+    {
+      "path": "test/secondary_pages_test.dart",
+      "churn": 769,
+      "touches": 9
+    },
+    {
+      "path": "lib/src/import_export/wordbook_importer.dart",
+      "churn": 753,
+      "touches": 4
+    },
+    {
+      "path": "pubspec.lock",
+      "churn": 714,
+      "touches": 7
+    },
+    {
+      "path": "lib/src/data/models.dart",
+      "churn": 694,
+      "touches": 2
+    },
+    {
+      "path": "lib/src/ui/reading_screen.dart",
+      "churn": 624,
+      "touches": 2
+    },
+    {
+      "path": "third_party/dependencies.json",
+      "churn": 618,
+      "touches": 1
+    },
+    {
+      "path": "lib/src/data/repositories/article_links_repository.dart",
+      "churn": 541,
+      "touches": 4
+    },
+    {
+      "path": "lib/src/learning/learning_service.dart",
+      "churn": 537,
+      "touches": 9
+    },
+    {
+      "path": "test/article_comments_test.dart",
+      "churn": 517,
+      "touches": 5
+    },
+    {
+      "path": "lib/src/data/repositories/relation_repository.dart",
+      "churn": 516,
+      "touches": 10
+    },
+    {
+      "path": "lib/src/ui/article_actions.dart",
+      "churn": 502,
+      "touches": 6
+    },
+    {
+      "path": "lib/src/ui/data_screen.dart",
+      "churn": 483,
+      "touches": 2
+    }
+  ]
+}

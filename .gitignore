@@ -1,0 +1,20 @@
+
+# 单独通过 Release 发布的材料
+/03_Windows程序/
+/05_视频材料/
+
+# 内部提交检查材料
+/SHA256SUMS.txt
+/提交检查报告.json
+/文件清单.csv
+
+# 私人数据和敏感信息
+userdata/
+.env
+.env.*
+!.env.example
+
+# Flutter 构建缓存
+.dart_tool/
+build/
+*.log
