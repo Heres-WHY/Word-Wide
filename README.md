@@ -4,6 +4,12 @@
 
 **Vibe Coding 参赛作品 | Windows x64 | 单机桌面应用 | 个人开发**
 
+## 快速体验
+
+- [观看或下载作品演示视频](https://github.com/IDeal1st-hub/Word-Wide/releases/download/v1.0.0/Word-Wide-Demo.mp4)
+- [下载 Windows 软件](https://github.com/IDeal1st-hub/Word-Wide/releases/download/v1.0.0/Word-Wide-Windows-x64.zip)
+
+  
 ## 1. 项目简介
 
 Word Wide 是一款面向英语学习者的桌面端学习软件，集词汇管理、文章精读、词汇用法积累、滚动背诵、学习检测和学习统计等功能于一体。
