@@ -1,0 +1,618 @@
+[
+  {
+    "name": "android_file_picker",
+    "version": "2.1.3",
+    "source": "https://pub.dev/packages/android_file_picker",
+    "license": "MIT",
+    "file": "licenses/android_file_picker.txt"
+  },
+  {
+    "name": "archive",
+    "version": "3.6.1",
+    "source": "https://pub.dev/packages/archive",
+    "license": "MIT",
+    "file": "licenses/archive.txt"
+  },
+  {
+    "name": "args",
+    "version": "2.7.0",
+    "source": "https://pub.dev/packages/args",
+    "license": "BSD-style",
+    "file": "licenses/args.txt"
+  },
+  {
+    "name": "async",
+    "version": "2.13.1",
+    "source": "https://pub.dev/packages/async",
+    "license": "BSD-style",
+    "file": "licenses/async.txt"
+  },
+  {
+    "name": "boolean_selector",
+    "version": "2.1.2",
+    "source": "https://pub.dev/packages/boolean_selector",
+    "license": "BSD-style",
+    "file": "licenses/boolean_selector.txt"
+  },
+  {
+    "name": "characters",
+    "version": "1.4.1",
+    "source": "https://pub.dev/packages/characters",
+    "license": "BSD-style",
+    "file": "licenses/characters.txt"
+  },
+  {
+    "name": "clock",
+    "version": "1.1.3",
+    "source": "https://pub.dev/packages/clock",
+    "license": "Apache-2.0",
+    "file": "licenses/clock.txt"
+  },
+  {
+    "name": "code_assets",
+    "version": "1.2.1",
+    "source": "https://pub.dev/packages/code_assets",
+    "license": "BSD-style",
+    "file": "licenses/code_assets.txt"
+  },
+  {
+    "name": "collection",
+    "version": "1.19.1",
+    "source": "https://pub.dev/packages/collection",
+    "license": "BSD-style",
+    "file": "licenses/collection.txt"
+  },
+  {
+    "name": "cross_file",
+    "version": "0.3.5+5",
+    "source": "https://pub.dev/packages/cross_file",
+    "license": "BSD-style",
+    "file": "licenses/cross_file.txt"
+  },
+  {
+    "name": "crypto",
+    "version": "3.0.8",
+    "source": "https://pub.dev/packages/crypto",
+    "license": "BSD-style",
+    "file": "licenses/crypto.txt"
+  },
+  {
+    "name": "dbus",
+    "version": "0.8.0",
+    "source": "https://pub.dev/packages/dbus",
+    "license": "See full license",
+    "file": "licenses/dbus.txt"
+  },
+  {
+    "name": "dev_build",
+    "version": "1.1.17",
+    "source": "https://pub.dev/packages/dev_build",
+    "license": "BSD-style",
+    "file": "licenses/dev_build.txt"
+  },
+  {
+    "name": "fake_async",
+    "version": "1.3.3",
+    "source": "https://pub.dev/packages/fake_async",
+    "license": "Apache-2.0",
+    "file": "licenses/fake_async.txt"
+  },
+  {
+    "name": "ffi",
+    "version": "2.2.0",
+    "source": "https://pub.dev/packages/ffi",
+    "license": "BSD-style",
+    "file": "licenses/ffi.txt"
+  },
+  {
+    "name": "ffi_leak_tracker",
+    "version": "0.1.2",
+    "source": "https://pub.dev/packages/ffi_leak_tracker",
+    "license": "BSD-style",
+    "file": "licenses/ffi_leak_tracker.txt"
+  },
+  {
+    "name": "file",
+    "version": "7.0.1",
+    "source": "https://pub.dev/packages/file",
+    "license": "BSD-style",
+    "file": "licenses/file.txt"
+  },
+  {
+    "name": "file_picker",
+    "version": "13.3.2",
+    "source": "https://pub.dev/packages/file_picker",
+    "license": "MIT",
+    "file": "licenses/file_picker.txt"
+  },
+  {
+    "name": "file_picker_darwin",
+    "version": "2.4.2",
+    "source": "https://pub.dev/packages/file_picker_darwin",
+    "license": "MIT",
+    "file": "licenses/file_picker_darwin.txt"
+  },
+  {
+    "name": "file_picker_linux",
+    "version": "2.0.3",
+    "source": "https://pub.dev/packages/file_picker_linux",
+    "license": "MIT",
+    "file": "licenses/file_picker_linux.txt"
+  },
+  {
+    "name": "file_picker_platform_interface",
+    "version": "4.2.0",
+    "source": "https://pub.dev/packages/file_picker_platform_interface",
+    "license": "MIT",
+    "file": "licenses/file_picker_platform_interface.txt"
+  },
+  {
+    "name": "file_picker_web",
+    "version": "4.2.0",
+    "source": "https://pub.dev/packages/file_picker_web",
+    "license": "MIT",
+    "file": "licenses/file_picker_web.txt"
+  },
+  {
+    "name": "flutter",
+    "version": "0.0.0",
+    "source": "https://github.com/flutter/flutter",
+    "license": "BSD-style",
+    "file": "licenses/flutter.txt"
+  },
+  {
+    "name": "flutter_lints",
+    "version": "4.0.0",
+    "source": "https://pub.dev/packages/flutter_lints",
+    "license": "BSD-style",
+    "file": "licenses/flutter_lints.txt"
+  },
+  {
+    "name": "flutter_markdown",
+    "version": "0.7.7+1",
+    "source": "https://pub.dev/packages/flutter_markdown",
+    "license": "BSD-style",
+    "file": "licenses/flutter_markdown.txt"
+  },
+  {
+    "name": "flutter_test",
+    "version": "0.0.0",
+    "source": "https://github.com/flutter/flutter",
+    "license": "BSD-style",
+    "file": "licenses/flutter_test.txt"
+  },
+  {
+    "name": "flutter_web_plugins",
+    "version": "0.0.0",
+    "source": "https://github.com/flutter/flutter",
+    "license": "BSD-style",
+    "file": "licenses/flutter_web_plugins.txt"
+  },
+  {
+    "name": "glob",
+    "version": "2.2.0",
+    "source": "https://pub.dev/packages/glob",
+    "license": "BSD-style",
+    "file": "licenses/glob.txt"
+  },
+  {
+    "name": "hooks",
+    "version": "2.0.2",
+    "source": "https://pub.dev/packages/hooks",
+    "license": "BSD-style",
+    "file": "licenses/hooks.txt"
+  },
+  {
+    "name": "http",
+    "version": "1.6.0",
+    "source": "https://pub.dev/packages/http",
+    "license": "BSD-style",
+    "file": "licenses/http.txt"
+  },
+  {
+    "name": "http_parser",
+    "version": "4.1.2",
+    "source": "https://pub.dev/packages/http_parser",
+    "license": "BSD-style",
+    "file": "licenses/http_parser.txt"
+  },
+  {
+    "name": "intl",
+    "version": "0.19.0",
+    "source": "https://pub.dev/packages/intl",
+    "license": "BSD-style",
+    "file": "licenses/intl.txt"
+  },
+  {
+    "name": "jni",
+    "version": "1.1.1",
+    "source": "https://pub.dev/packages/jni",
+    "license": "BSD-style",
+    "file": "licenses/jni.txt"
+  },
+  {
+    "name": "jni_flutter",
+    "version": "1.0.4+1",
+    "source": "https://pub.dev/packages/jni_flutter",
+    "license": "BSD-style",
+    "file": "licenses/jni_flutter.txt"
+  },
+  {
+    "name": "jni_util",
+    "version": "1.0.0",
+    "source": "https://pub.dev/packages/jni_util",
+    "license": "BSD-style",
+    "file": "licenses/jni_util.txt"
+  },
+  {
+    "name": "leak_tracker",
+    "version": "11.0.2",
+    "source": "https://pub.dev/packages/leak_tracker",
+    "license": "BSD-style",
+    "file": "licenses/leak_tracker.txt"
+  },
+  {
+    "name": "leak_tracker_flutter_testing",
+    "version": "3.0.10",
+    "source": "https://pub.dev/packages/leak_tracker_flutter_testing",
+    "license": "BSD-style",
+    "file": "licenses/leak_tracker_flutter_testing.txt"
+  },
+  {
+    "name": "leak_tracker_testing",
+    "version": "3.0.2",
+    "source": "https://pub.dev/packages/leak_tracker_testing",
+    "license": "BSD-style",
+    "file": "licenses/leak_tracker_testing.txt"
+  },
+  {
+    "name": "lints",
+    "version": "4.0.0",
+    "source": "https://pub.dev/packages/lints",
+    "license": "BSD-style",
+    "file": "licenses/lints.txt"
+  },
+  {
+    "name": "logging",
+    "version": "1.3.0",
+    "source": "https://pub.dev/packages/logging",
+    "license": "BSD-style",
+    "file": "licenses/logging.txt"
+  },
+  {
+    "name": "markdown",
+    "version": "7.3.1",
+    "source": "https://pub.dev/packages/markdown",
+    "license": "BSD-style",
+    "file": "licenses/markdown.txt"
+  },
+  {
+    "name": "matcher",
+    "version": "0.12.20",
+    "source": "https://pub.dev/packages/matcher",
+    "license": "BSD-style",
+    "file": "licenses/matcher.txt"
+  },
+  {
+    "name": "material_color_utilities",
+    "version": "0.13.0",
+    "source": "https://pub.dev/packages/material_color_utilities",
+    "license": "Apache-2.0",
+    "file": "licenses/material_color_utilities.txt"
+  },
+  {
+    "name": "meta",
+    "version": "1.18.3",
+    "source": "https://pub.dev/packages/meta",
+    "license": "BSD-style",
+    "file": "licenses/meta.txt"
+  },
+  {
+    "name": "native_toolchain_c",
+    "version": "0.19.2",
+    "source": "https://pub.dev/packages/native_toolchain_c",
+    "license": "BSD-style",
+    "file": "licenses/native_toolchain_c.txt"
+  },
+  {
+    "name": "objective_c",
+    "version": "9.5.0",
+    "source": "https://pub.dev/packages/objective_c",
+    "license": "BSD-style",
+    "file": "licenses/objective_c.txt"
+  },
+  {
+    "name": "package_config",
+    "version": "3.0.0",
+    "source": "https://pub.dev/packages/package_config",
+    "license": "BSD-style",
+    "file": "licenses/package_config.txt"
+  },
+  {
+    "name": "path",
+    "version": "1.9.1",
+    "source": "https://pub.dev/packages/path",
+    "license": "BSD-style",
+    "file": "licenses/path.txt"
+  },
+  {
+    "name": "path_provider",
+    "version": "2.1.6",
+    "source": "https://pub.dev/packages/path_provider",
+    "license": "BSD-style",
+    "file": "licenses/path_provider.txt"
+  },
+  {
+    "name": "path_provider_android",
+    "version": "2.3.1",
+    "source": "https://pub.dev/packages/path_provider_android",
+    "license": "BSD-style",
+    "file": "licenses/path_provider_android.txt"
+  },
+  {
+    "name": "path_provider_foundation",
+    "version": "2.6.0",
+    "source": "https://pub.dev/packages/path_provider_foundation",
+    "license": "BSD-style",
+    "file": "licenses/path_provider_foundation.txt"
+  },
+  {
+    "name": "path_provider_linux",
+    "version": "2.2.2",
+    "source": "https://pub.dev/packages/path_provider_linux",
+    "license": "BSD-style",
+    "file": "licenses/path_provider_linux.txt"
+  },
+  {
+    "name": "path_provider_platform_interface",
+    "version": "2.1.3",
+    "source": "https://pub.dev/packages/path_provider_platform_interface",
+    "license": "BSD-style",
+    "file": "licenses/path_provider_platform_interface.txt"
+  },
+  {
+    "name": "path_provider_windows",
+    "version": "2.3.0",
+    "source": "https://pub.dev/packages/path_provider_windows",
+    "license": "BSD-style",
+    "file": "licenses/path_provider_windows.txt"
+  },
+  {
+    "name": "petitparser",
+    "version": "7.0.2",
+    "source": "https://pub.dev/packages/petitparser",
+    "license": "MIT",
+    "file": "licenses/petitparser.txt"
+  },
+  {
+    "name": "platform",
+    "version": "3.2.0",
+    "source": "https://pub.dev/packages/platform",
+    "license": "BSD-style",
+    "file": "licenses/platform.txt"
+  },
+  {
+    "name": "plugin_platform_interface",
+    "version": "2.1.8",
+    "source": "https://pub.dev/packages/plugin_platform_interface",
+    "license": "BSD-style",
+    "file": "licenses/plugin_platform_interface.txt"
+  },
+  {
+    "name": "pool",
+    "version": "1.5.3",
+    "source": "https://pub.dev/packages/pool",
+    "license": "BSD-style",
+    "file": "licenses/pool.txt"
+  },
+  {
+    "name": "process_run",
+    "version": "1.4.1+1",
+    "source": "https://pub.dev/packages/process_run",
+    "license": "BSD-style",
+    "file": "licenses/process_run.txt"
+  },
+  {
+    "name": "pub_semver",
+    "version": "2.2.1",
+    "source": "https://pub.dev/packages/pub_semver",
+    "license": "BSD-style",
+    "file": "licenses/pub_semver.txt"
+  },
+  {
+    "name": "record_use",
+    "version": "0.6.0",
+    "source": "https://pub.dev/packages/record_use",
+    "license": "BSD-style",
+    "file": "licenses/record_use.txt"
+  },
+  {
+    "name": "sky_engine",
+    "version": "0.0.0",
+    "source": "https://github.com/flutter/flutter",
+    "license": "Apache-2.0",
+    "file": "licenses/sky_engine.txt"
+  },
+  {
+    "name": "source_span",
+    "version": "1.10.2",
+    "source": "https://pub.dev/packages/source_span",
+    "license": "BSD-style",
+    "file": "licenses/source_span.txt"
+  },
+  {
+    "name": "sqflite",
+    "version": "2.4.5",
+    "source": "https://pub.dev/packages/sqflite",
+    "license": "BSD-style",
+    "file": "licenses/sqflite.txt"
+  },
+  {
+    "name": "sqflite_android",
+    "version": "2.4.5",
+    "source": "https://pub.dev/packages/sqflite_android",
+    "license": "BSD-style",
+    "file": "licenses/sqflite_android.txt"
+  },
+  {
+    "name": "sqflite_common",
+    "version": "2.5.14",
+    "source": "https://pub.dev/packages/sqflite_common",
+    "license": "BSD-style",
+    "file": "licenses/sqflite_common.txt"
+  },
+  {
+    "name": "sqflite_common_ffi",
+    "version": "2.4.5",
+    "source": "https://pub.dev/packages/sqflite_common_ffi",
+    "license": "BSD-style",
+    "file": "licenses/sqflite_common_ffi.txt"
+  },
+  {
+    "name": "sqflite_common_ffi_web",
+    "version": "1.2.0",
+    "source": "https://pub.dev/packages/sqflite_common_ffi_web",
+    "license": "BSD-style",
+    "file": "licenses/sqflite_common_ffi_web.txt"
+  },
+  {
+    "name": "sqflite_darwin",
+    "version": "2.4.4+1",
+    "source": "https://pub.dev/packages/sqflite_darwin",
+    "license": "BSD-style",
+    "file": "licenses/sqflite_darwin.txt"
+  },
+  {
+    "name": "sqflite_platform_interface",
+    "version": "2.4.3",
+    "source": "https://pub.dev/packages/sqflite_platform_interface",
+    "license": "BSD-style",
+    "file": "licenses/sqflite_platform_interface.txt"
+  },
+  {
+    "name": "sqlite3",
+    "version": "3.5.2",
+    "source": "https://pub.dev/packages/sqlite3",
+    "license": "MIT",
+    "file": "licenses/sqlite3.txt"
+  },
+  {
+    "name": "sqlite3_flutter_libs",
+    "version": "0.5.42",
+    "source": "https://pub.dev/packages/sqlite3_flutter_libs",
+    "license": "MIT",
+    "file": "licenses/sqlite3_flutter_libs.txt"
+  },
+  {
+    "name": "stack_trace",
+    "version": "1.12.2",
+    "source": "https://pub.dev/packages/stack_trace",
+    "license": "BSD-style",
+    "file": "licenses/stack_trace.txt"
+  },
+  {
+    "name": "stream_channel",
+    "version": "2.1.4",
+    "source": "https://pub.dev/packages/stream_channel",
+    "license": "BSD-style",
+    "file": "licenses/stream_channel.txt"
+  },
+  {
+    "name": "string_scanner",
+    "version": "1.4.1",
+    "source": "https://pub.dev/packages/string_scanner",
+    "license": "BSD-style",
+    "file": "licenses/string_scanner.txt"
+  },
+  {
+    "name": "synchronized",
+    "version": "3.5.0",
+    "source": "https://pub.dev/packages/synchronized",
+    "license": "MIT",
+    "file": "licenses/synchronized.txt"
+  },
+  {
+    "name": "term_glyph",
+    "version": "1.2.2",
+    "source": "https://pub.dev/packages/term_glyph",
+    "license": "BSD-style",
+    "file": "licenses/term_glyph.txt"
+  },
+  {
+    "name": "test_api",
+    "version": "0.7.12",
+    "source": "https://pub.dev/packages/test_api",
+    "license": "BSD-style",
+    "file": "licenses/test_api.txt"
+  },
+  {
+    "name": "typed_data",
+    "version": "1.4.0",
+    "source": "https://pub.dev/packages/typed_data",
+    "license": "BSD-style",
+    "file": "licenses/typed_data.txt"
+  },
+  {
+    "name": "vector_math",
+    "version": "2.4.0",
+    "source": "https://pub.dev/packages/vector_math",
+    "license": "BSD-style",
+    "file": "licenses/vector_math.txt"
+  },
+  {
+    "name": "vm_service",
+    "version": "15.4.0",
+    "source": "https://pub.dev/packages/vm_service",
+    "license": "BSD-style",
+    "file": "licenses/vm_service.txt"
+  },
+  {
+    "name": "web",
+    "version": "1.1.2",
+    "source": "https://pub.dev/packages/web",
+    "license": "BSD-style",
+    "file": "licenses/web.txt"
+  },
+  {
+    "name": "win32",
+    "version": "6.4.0",
+    "source": "https://pub.dev/packages/win32",
+    "license": "BSD-style",
+    "file": "licenses/win32.txt"
+  },
+  {
+    "name": "windows_file_picker",
+    "version": "2.0.1",
+    "source": "https://pub.dev/packages/windows_file_picker",
+    "license": "MIT",
+    "file": "licenses/windows_file_picker.txt"
+  },
+  {
+    "name": "xdg_directories",
+    "version": "1.1.0",
+    "source": "https://pub.dev/packages/xdg_directories",
+    "license": "BSD-style",
+    "file": "licenses/xdg_directories.txt"
+  },
+  {
+    "name": "xml",
+    "version": "7.0.1",
+    "source": "https://pub.dev/packages/xml",
+    "license": "MIT",
+    "file": "licenses/xml.txt"
+  },
+  {
+    "name": "yaml",
+    "version": "3.1.4",
+    "source": "https://pub.dev/packages/yaml",
+    "license": "MIT",
+    "file": "licenses/yaml.txt"
+  },
+  {
+    "name": "Material Icons",
+    "version": "Flutter SDK 3.47.9",
+    "source": "https://github.com/google/material-design-icons",
+    "license": "Apache-2.0",
+    "file": "licenses/material_icons.txt"
+  }
+]

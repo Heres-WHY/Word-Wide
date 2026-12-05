@@ -1,0 +1,94 @@
+# Resolved dependency license inventory
+
+Generated from pubspec.lock and installed package LICENSE files; complete texts are preserved. License labels below are descriptive; the complete upstream text controls.
+
+| Package | Resolved version | License text | Source |
+|---|---|---|---|
+| android_file_picker | 2.1.3 | [MIT](licenses/android_file_picker.txt) | [upstream](https://pub.dev/packages/android_file_picker) |
+| archive | 3.6.1 | [MIT](licenses/archive.txt) | [upstream](https://pub.dev/packages/archive) |
+| args | 2.7.0 | [BSD-style](licenses/args.txt) | [upstream](https://pub.dev/packages/args) |
+| async | 2.13.1 | [BSD-style](licenses/async.txt) | [upstream](https://pub.dev/packages/async) |
+| boolean_selector | 2.1.2 | [BSD-style](licenses/boolean_selector.txt) | [upstream](https://pub.dev/packages/boolean_selector) |
+| characters | 1.4.1 | [BSD-style](licenses/characters.txt) | [upstream](https://pub.dev/packages/characters) |
+| clock | 1.1.3 | [Apache-2.0](licenses/clock.txt) | [upstream](https://pub.dev/packages/clock) |
+| code_assets | 1.2.1 | [BSD-style](licenses/code_assets.txt) | [upstream](https://pub.dev/packages/code_assets) |
+| collection | 1.19.1 | [BSD-style](licenses/collection.txt) | [upstream](https://pub.dev/packages/collection) |
+| cross_file | 0.3.5+5 | [BSD-style](licenses/cross_file.txt) | [upstream](https://pub.dev/packages/cross_file) |
+| crypto | 3.0.8 | [BSD-style](licenses/crypto.txt) | [upstream](https://pub.dev/packages/crypto) |
+| dbus | 0.8.0 | [See full license](licenses/dbus.txt) | [upstream](https://pub.dev/packages/dbus) |
+| dev_build | 1.1.17 | [BSD-style](licenses/dev_build.txt) | [upstream](https://pub.dev/packages/dev_build) |
+| fake_async | 1.3.3 | [Apache-2.0](licenses/fake_async.txt) | [upstream](https://pub.dev/packages/fake_async) |
+| ffi | 2.2.0 | [BSD-style](licenses/ffi.txt) | [upstream](https://pub.dev/packages/ffi) |
+| ffi_leak_tracker | 0.1.2 | [BSD-style](licenses/ffi_leak_tracker.txt) | [upstream](https://pub.dev/packages/ffi_leak_tracker) |
+| file | 7.0.1 | [BSD-style](licenses/file.txt) | [upstream](https://pub.dev/packages/file) |
+| file_picker | 13.3.2 | [MIT](licenses/file_picker.txt) | [upstream](https://pub.dev/packages/file_picker) |
+| file_picker_darwin | 2.4.2 | [MIT](licenses/file_picker_darwin.txt) | [upstream](https://pub.dev/packages/file_picker_darwin) |
+| file_picker_linux | 2.0.3 | [MIT](licenses/file_picker_linux.txt) | [upstream](https://pub.dev/packages/file_picker_linux) |
+| file_picker_platform_interface | 4.2.0 | [MIT](licenses/file_picker_platform_interface.txt) | [upstream](https://pub.dev/packages/file_picker_platform_interface) |
+| file_picker_web | 4.2.0 | [MIT](licenses/file_picker_web.txt) | [upstream](https://pub.dev/packages/file_picker_web) |
+| flutter | 0.0.0 | [BSD-style](licenses/flutter.txt) | [upstream](https://github.com/flutter/flutter) |
+| flutter_lints | 4.0.0 | [BSD-style](licenses/flutter_lints.txt) | [upstream](https://pub.dev/packages/flutter_lints) |
+| flutter_markdown | 0.7.7+1 | [BSD-style](licenses/flutter_markdown.txt) | [upstream](https://pub.dev/packages/flutter_markdown) |
+| flutter_test | 0.0.0 | [BSD-style](licenses/flutter_test.txt) | [upstream](https://github.com/flutter/flutter) |
+| flutter_web_plugins | 0.0.0 | [BSD-style](licenses/flutter_web_plugins.txt) | [upstream](https://github.com/flutter/flutter) |
+| glob | 2.2.0 | [BSD-style](licenses/glob.txt) | [upstream](https://pub.dev/packages/glob) |
+| hooks | 2.0.2 | [BSD-style](licenses/hooks.txt) | [upstream](https://pub.dev/packages/hooks) |
+| http | 1.6.0 | [BSD-style](licenses/http.txt) | [upstream](https://pub.dev/packages/http) |
+| http_parser | 4.1.2 | [BSD-style](licenses/http_parser.txt) | [upstream](https://pub.dev/packages/http_parser) |
+| intl | 0.19.0 | [BSD-style](licenses/intl.txt) | [upstream](https://pub.dev/packages/intl) |
+| jni | 1.1.1 | [BSD-style](licenses/jni.txt) | [upstream](https://pub.dev/packages/jni) |
+| jni_flutter | 1.0.4+1 | [BSD-style](licenses/jni_flutter.txt) | [upstream](https://pub.dev/packages/jni_flutter) |
+| jni_util | 1.0.0 | [BSD-style](licenses/jni_util.txt) | [upstream](https://pub.dev/packages/jni_util) |
+| leak_tracker | 11.0.2 | [BSD-style](licenses/leak_tracker.txt) | [upstream](https://pub.dev/packages/leak_tracker) |
+| leak_tracker_flutter_testing | 3.0.10 | [BSD-style](licenses/leak_tracker_flutter_testing.txt) | [upstream](https://pub.dev/packages/leak_tracker_flutter_testing) |
+| leak_tracker_testing | 3.0.2 | [BSD-style](licenses/leak_tracker_testing.txt) | [upstream](https://pub.dev/packages/leak_tracker_testing) |
+| lints | 4.0.0 | [BSD-style](licenses/lints.txt) | [upstream](https://pub.dev/packages/lints) |
+| logging | 1.3.0 | [BSD-style](licenses/logging.txt) | [upstream](https://pub.dev/packages/logging) |
+| markdown | 7.3.1 | [BSD-style](licenses/markdown.txt) | [upstream](https://pub.dev/packages/markdown) |
+| matcher | 0.12.20 | [BSD-style](licenses/matcher.txt) | [upstream](https://pub.dev/packages/matcher) |
+| material_color_utilities | 0.13.0 | [Apache-2.0](licenses/material_color_utilities.txt) | [upstream](https://pub.dev/packages/material_color_utilities) |
+| meta | 1.18.3 | [BSD-style](licenses/meta.txt) | [upstream](https://pub.dev/packages/meta) |
+| native_toolchain_c | 0.19.2 | [BSD-style](licenses/native_toolchain_c.txt) | [upstream](https://pub.dev/packages/native_toolchain_c) |
+| objective_c | 9.5.0 | [BSD-style](licenses/objective_c.txt) | [upstream](https://pub.dev/packages/objective_c) |
+| package_config | 3.0.0 | [BSD-style](licenses/package_config.txt) | [upstream](https://pub.dev/packages/package_config) |
+| path | 1.9.1 | [BSD-style](licenses/path.txt) | [upstream](https://pub.dev/packages/path) |
+| path_provider | 2.1.6 | [BSD-style](licenses/path_provider.txt) | [upstream](https://pub.dev/packages/path_provider) |
+| path_provider_android | 2.3.1 | [BSD-style](licenses/path_provider_android.txt) | [upstream](https://pub.dev/packages/path_provider_android) |
+| path_provider_foundation | 2.6.0 | [BSD-style](licenses/path_provider_foundation.txt) | [upstream](https://pub.dev/packages/path_provider_foundation) |
+| path_provider_linux | 2.2.2 | [BSD-style](licenses/path_provider_linux.txt) | [upstream](https://pub.dev/packages/path_provider_linux) |
+| path_provider_platform_interface | 2.1.3 | [BSD-style](licenses/path_provider_platform_interface.txt) | [upstream](https://pub.dev/packages/path_provider_platform_interface) |
+| path_provider_windows | 2.3.0 | [BSD-style](licenses/path_provider_windows.txt) | [upstream](https://pub.dev/packages/path_provider_windows) |
+| petitparser | 7.0.2 | [MIT](licenses/petitparser.txt) | [upstream](https://pub.dev/packages/petitparser) |
+| platform | 3.2.0 | [BSD-style](licenses/platform.txt) | [upstream](https://pub.dev/packages/platform) |
+| plugin_platform_interface | 2.1.8 | [BSD-style](licenses/plugin_platform_interface.txt) | [upstream](https://pub.dev/packages/plugin_platform_interface) |
+| pool | 1.5.3 | [BSD-style](licenses/pool.txt) | [upstream](https://pub.dev/packages/pool) |
+| process_run | 1.4.1+1 | [BSD-style](licenses/process_run.txt) | [upstream](https://pub.dev/packages/process_run) |
+| pub_semver | 2.2.1 | [BSD-style](licenses/pub_semver.txt) | [upstream](https://pub.dev/packages/pub_semver) |
+| record_use | 0.6.0 | [BSD-style](licenses/record_use.txt) | [upstream](https://pub.dev/packages/record_use) |
+| sky_engine | 0.0.0 | [Apache-2.0](licenses/sky_engine.txt) | [upstream](https://github.com/flutter/flutter) |
+| source_span | 1.10.2 | [BSD-style](licenses/source_span.txt) | [upstream](https://pub.dev/packages/source_span) |
+| sqflite | 2.4.5 | [BSD-style](licenses/sqflite.txt) | [upstream](https://pub.dev/packages/sqflite) |
+| sqflite_android | 2.4.5 | [BSD-style](licenses/sqflite_android.txt) | [upstream](https://pub.dev/packages/sqflite_android) |
+| sqflite_common | 2.5.14 | [BSD-style](licenses/sqflite_common.txt) | [upstream](https://pub.dev/packages/sqflite_common) |
+| sqflite_common_ffi | 2.4.5 | [BSD-style](licenses/sqflite_common_ffi.txt) | [upstream](https://pub.dev/packages/sqflite_common_ffi) |
+| sqflite_common_ffi_web | 1.2.0 | [BSD-style](licenses/sqflite_common_ffi_web.txt) | [upstream](https://pub.dev/packages/sqflite_common_ffi_web) |
+| sqflite_darwin | 2.4.4+1 | [BSD-style](licenses/sqflite_darwin.txt) | [upstream](https://pub.dev/packages/sqflite_darwin) |
+| sqflite_platform_interface | 2.4.3 | [BSD-style](licenses/sqflite_platform_interface.txt) | [upstream](https://pub.dev/packages/sqflite_platform_interface) |
+| sqlite3 | 3.5.2 | [MIT](licenses/sqlite3.txt) | [upstream](https://pub.dev/packages/sqlite3) |
+| sqlite3_flutter_libs | 0.5.42 | [MIT](licenses/sqlite3_flutter_libs.txt) | [upstream](https://pub.dev/packages/sqlite3_flutter_libs) |
+| stack_trace | 1.12.2 | [BSD-style](licenses/stack_trace.txt) | [upstream](https://pub.dev/packages/stack_trace) |
+| stream_channel | 2.1.4 | [BSD-style](licenses/stream_channel.txt) | [upstream](https://pub.dev/packages/stream_channel) |
+| string_scanner | 1.4.1 | [BSD-style](licenses/string_scanner.txt) | [upstream](https://pub.dev/packages/string_scanner) |
+| synchronized | 3.5.0 | [MIT](licenses/synchronized.txt) | [upstream](https://pub.dev/packages/synchronized) |
+| term_glyph | 1.2.2 | [BSD-style](licenses/term_glyph.txt) | [upstream](https://pub.dev/packages/term_glyph) |
+| test_api | 0.7.12 | [BSD-style](licenses/test_api.txt) | [upstream](https://pub.dev/packages/test_api) |
+| typed_data | 1.4.0 | [BSD-style](licenses/typed_data.txt) | [upstream](https://pub.dev/packages/typed_data) |
+| vector_math | 2.4.0 | [BSD-style](licenses/vector_math.txt) | [upstream](https://pub.dev/packages/vector_math) |
+| vm_service | 15.4.0 | [BSD-style](licenses/vm_service.txt) | [upstream](https://pub.dev/packages/vm_service) |
+| web | 1.1.2 | [BSD-style](licenses/web.txt) | [upstream](https://pub.dev/packages/web) |
+| win32 | 6.4.0 | [BSD-style](licenses/win32.txt) | [upstream](https://pub.dev/packages/win32) |
+| windows_file_picker | 2.0.1 | [MIT](licenses/windows_file_picker.txt) | [upstream](https://pub.dev/packages/windows_file_picker) |
+| xdg_directories | 1.1.0 | [BSD-style](licenses/xdg_directories.txt) | [upstream](https://pub.dev/packages/xdg_directories) |
+| xml | 7.0.1 | [MIT](licenses/xml.txt) | [upstream](https://pub.dev/packages/xml) |
+| yaml | 3.1.4 | [MIT](licenses/yaml.txt) | [upstream](https://pub.dev/packages/yaml) |
+| Material Icons | Flutter SDK 3.47.9 | [Apache-2.0](licenses/material_icons.txt) | [upstream](https://github.com/google/material-design-icons) |

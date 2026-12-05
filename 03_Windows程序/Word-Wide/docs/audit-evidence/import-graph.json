@@ -1,0 +1,649 @@
+{
+  "root": "lib/main.dart",
+  "reachable": [
+    "lib/src/ui/search_alias_settings.dart",
+    "lib/src/ui/navigation_editor.dart",
+    "lib/src/ui/home_screen.dart",
+    "lib/src/core/ids.dart",
+    "lib/src/ui/article_typography.dart",
+    "lib/src/data/schema.dart",
+    "lib/src/ui/workspace_page.dart",
+    "lib/src/ui/usage_word_links.dart",
+    "lib/src/data/repositories/article_repository.dart",
+    "lib/src/data/repositories/wordbook_repository.dart",
+    "lib/src/data/database.dart",
+    "lib/src/ui/reading_screen.dart",
+    "lib/src/ui/recycle_bin_screen.dart",
+    "lib/src/import_export/markdown_importer.dart",
+    "lib/src/learning/daily_task.dart",
+    "lib/src/ui/word_table.dart",
+    "lib/src/ui/articles_screen.dart",
+    "lib/src/data/repositories/study_repository.dart",
+    "lib/src/ui/usage_editing_controller.dart",
+    "lib/src/ui/article_reading_text.dart",
+    "lib/src/domain/sorting/saved_views.dart",
+    "lib/src/ui/word_label.dart",
+    "lib/src/ui/word_detail_screen.dart",
+    "lib/src/core/interface_preferences.dart",
+    "lib/src/ui/recent_words_screen.dart",
+    "lib/src/ui/app_select.dart",
+    "lib/src/sync/sync_engine.dart",
+    "lib/src/ui/wordbooks_screen.dart",
+    "lib/src/ui/add_word_dialog.dart",
+    "lib/src/core/windows_speech.dart",
+    "lib/src/ui/quiz_setup_screen.dart",
+    "lib/src/learning/stats_service.dart",
+    "lib/src/data/repositories/catalog_folder_repository.dart",
+    "lib/src/import_export/markdown_exporter.dart",
+    "lib/src/core/data_profile.dart",
+    "lib/src/sync/sync_service.dart",
+    "lib/src/ui/part_of_speech.dart",
+    "lib/src/ui/dictionary_mapping_dialog.dart",
+    "lib/src/learning/word_mastery.dart",
+    "lib/src/learning/learning_service.dart",
+    "lib/src/core/usage_markdown.dart",
+    "lib/src/core/services.dart",
+    "lib/src/learning/quiz.dart",
+    "lib/src/ui/data_profile_picker.dart",
+    "lib/src/ui/article_focus.dart",
+    "lib/src/core/wiki_links.dart",
+    "lib/src/ui/quiz_history_screen.dart",
+    "lib/src/ui/theme_colors.dart",
+    "lib/src/import_export/cet6_sample.dart",
+    "lib/src/ui/unclassified_words_screen.dart",
+    "lib/src/core/word_forms.dart",
+    "lib/src/ui/dialog_submit.dart",
+    "lib/src/core/performance_probe.dart",
+    "lib/src/import_export/backup.dart",
+    "lib/src/data/repositories/article_links_repository.dart",
+    "lib/src/app.dart",
+    "lib/src/ui/vocabulary_screen.dart",
+    "lib/src/data/repositories/word_repository.dart",
+    "lib/src/data/repositories/usage_word_links_repository.dart",
+    "lib/src/data/repositories/article_formatting_repository.dart",
+    "lib/src/import_export/cet4_sample.dart",
+    "lib/src/ui/usage_linked_text.dart",
+    "lib/src/data/text_ranges.dart",
+    "lib/src/ui/selection_menu.dart",
+    "lib/src/ui/dashboard_components.dart",
+    "lib/src/ui/meaning_source.dart",
+    "lib/src/import_export/wordbook_importer.dart",
+    "lib/src/core/word_marks.dart",
+    "lib/src/core/reading_position.dart",
+    "lib/src/ui/learning_screen.dart",
+    "lib/src/sync/transports/sync_transport.dart",
+    "lib/src/core/word_detail_notes.dart",
+    "lib/src/data/catalog_preferences.dart",
+    "lib/src/ui/data_screen.dart",
+    "lib/src/core/search_query.dart",
+    "lib/src/ui/interface_settings.dart",
+    "lib/src/ui/font_settings.dart",
+    "lib/src/learning/reading_vocabulary.dart",
+    "lib/main.dart",
+    "lib/src/ui/markdown_export_action.dart",
+    "lib/src/core/concise_gloss.dart",
+    "lib/src/ui/study_components.dart",
+    "lib/src/ui/workspace_frame.dart",
+    "lib/src/ui/panel_toggle_icon.dart",
+    "lib/src/domain/sorting/sort_service.dart",
+    "lib/src/core/navigation_order.dart",
+    "lib/src/learning/stats.dart",
+    "lib/src/learning/reading_recommender.dart",
+    "lib/src/sync/transports/webdav_transport.dart",
+    "lib/src/ui/workspace_components.dart",
+    "lib/src/core/definition_parts.dart",
+    "lib/src/ui/usage_input_dialog.dart",
+    "lib/src/learning/srs.dart",
+    "lib/src/data/repositories/relation_repository.dart",
+    "lib/src/ui/stats_screen.dart",
+    "lib/src/data/models.dart",
+    "lib/src/learning/review_projection.dart",
+    "lib/src/data/family_catalog.dart",
+    "lib/src/data/article_events.dart",
+    "lib/src/ui/families_screen.dart",
+    "lib/src/ui/review_plan_screen.dart",
+    "lib/src/ui/quiz_components.dart",
+    "lib/src/ui/article_actions.dart"
+  ],
+  "unreachable": [
+    "lib/src/ui/sync_screen.dart",
+    "lib/src/sync/transports/directory_transport.dart",
+    "lib/src/domain/search/search_service.dart"
+  ],
+  "edges": {
+    "lib/main.dart": [
+      "lib/src/core/data_profile.dart",
+      "lib/src/app.dart",
+      "lib/src/core/services.dart",
+      "lib/src/ui/data_profile_picker.dart"
+    ],
+    "lib/src/app.dart": [
+      "lib/src/ui/interface_settings.dart",
+      "lib/src/ui/families_screen.dart",
+      "lib/src/ui/learning_screen.dart",
+      "lib/src/ui/reading_screen.dart",
+      "lib/src/ui/recycle_bin_screen.dart",
+      "lib/src/core/services.dart",
+      "lib/src/ui/workspace_page.dart",
+      "lib/src/ui/dialog_submit.dart",
+      "lib/src/ui/articles_screen.dart",
+      "lib/src/ui/app_select.dart",
+      "lib/src/ui/stats_screen.dart",
+      "lib/src/ui/data_screen.dart",
+      "lib/src/ui/workspace_frame.dart",
+      "lib/src/ui/vocabulary_screen.dart",
+      "lib/src/ui/wordbooks_screen.dart",
+      "lib/src/ui/home_screen.dart"
+    ],
+    "lib/src/core/concise_gloss.dart": [
+      "lib/src/data/models.dart"
+    ],
+    "lib/src/core/data_profile.dart": [],
+    "lib/src/core/definition_parts.dart": [
+      "lib/src/data/models.dart"
+    ],
+    "lib/src/core/ids.dart": [],
+    "lib/src/core/interface_preferences.dart": [],
+    "lib/src/core/navigation_order.dart": [],
+    "lib/src/core/performance_probe.dart": [],
+    "lib/src/core/reading_position.dart": [
+      "lib/src/core/word_forms.dart"
+    ],
+    "lib/src/core/search_query.dart": [],
+    "lib/src/core/services.dart": [
+      "lib/src/core/interface_preferences.dart",
+      "lib/src/data/repositories/usage_word_links_repository.dart",
+      "lib/src/core/navigation_order.dart",
+      "lib/src/data/repositories/article_formatting_repository.dart",
+      "lib/src/learning/stats_service.dart",
+      "lib/src/data/repositories/catalog_folder_repository.dart",
+      "lib/src/data/repositories/relation_repository.dart",
+      "lib/src/import_export/markdown_exporter.dart",
+      "lib/src/import_export/wordbook_importer.dart",
+      "lib/src/core/data_profile.dart",
+      "lib/src/core/word_marks.dart",
+      "lib/src/data/repositories/wordbook_repository.dart",
+      "lib/src/data/repositories/article_repository.dart",
+      "lib/src/sync/sync_service.dart",
+      "lib/src/data/database.dart",
+      "lib/src/learning/learning_service.dart",
+      "lib/src/data/repositories/study_repository.dart",
+      "lib/src/core/performance_probe.dart",
+      "lib/src/import_export/backup.dart",
+      "lib/src/data/repositories/article_links_repository.dart",
+      "lib/src/data/repositories/word_repository.dart"
+    ],
+    "lib/src/core/usage_markdown.dart": [],
+    "lib/src/core/wiki_links.dart": [],
+    "lib/src/core/windows_speech.dart": [],
+    "lib/src/core/word_detail_notes.dart": [],
+    "lib/src/core/word_forms.dart": [],
+    "lib/src/core/word_marks.dart": [],
+    "lib/src/data/article_events.dart": [],
+    "lib/src/data/catalog_preferences.dart": [],
+    "lib/src/data/database.dart": [
+      "lib/src/data/schema.dart"
+    ],
+    "lib/src/data/family_catalog.dart": [
+      "lib/src/learning/word_mastery.dart",
+      "lib/src/data/models.dart"
+    ],
+    "lib/src/data/models.dart": [],
+    "lib/src/data/schema.dart": [],
+    "lib/src/data/text_ranges.dart": [],
+    "lib/src/import_export/backup.dart": [],
+    "lib/src/import_export/cet4_sample.dart": [],
+    "lib/src/import_export/cet6_sample.dart": [],
+    "lib/src/import_export/markdown_exporter.dart": [
+      "lib/src/data/repositories/relation_repository.dart",
+      "lib/src/core/wiki_links.dart",
+      "lib/src/data/repositories/word_repository.dart",
+      "lib/src/data/models.dart"
+    ],
+    "lib/src/import_export/markdown_importer.dart": [
+      "lib/src/core/ids.dart",
+      "lib/src/data/repositories/wordbook_repository.dart",
+      "lib/src/data/repositories/word_repository.dart",
+      "lib/src/data/models.dart"
+    ],
+    "lib/src/import_export/wordbook_importer.dart": [
+      "lib/src/core/ids.dart",
+      "lib/src/import_export/cet6_sample.dart",
+      "lib/src/data/repositories/relation_repository.dart",
+      "lib/src/data/repositories/study_repository.dart",
+      "lib/src/import_export/cet4_sample.dart",
+      "lib/src/data/models.dart",
+      "lib/src/data/repositories/wordbook_repository.dart",
+      "lib/src/data/repositories/word_repository.dart"
+    ],
+    "lib/src/learning/daily_task.dart": [
+      "lib/src/core/ids.dart",
+      "lib/src/data/repositories/study_repository.dart",
+      "lib/src/data/repositories/word_repository.dart",
+      "lib/src/data/models.dart"
+    ],
+    "lib/src/learning/learning_service.dart": [
+      "lib/src/core/ids.dart",
+      "lib/src/data/repositories/word_repository.dart",
+      "lib/src/learning/quiz.dart",
+      "lib/src/learning/srs.dart",
+      "lib/src/data/repositories/study_repository.dart",
+      "lib/src/data/models.dart",
+      "lib/src/learning/daily_task.dart"
+    ],
+    "lib/src/learning/quiz.dart": [],
+    "lib/src/learning/reading_recommender.dart": [
+      "lib/src/core/ids.dart",
+      "lib/src/learning/reading_vocabulary.dart"
+    ],
+    "lib/src/learning/reading_vocabulary.dart": [
+      "lib/src/core/ids.dart",
+      "lib/src/data/repositories/word_repository.dart",
+      "lib/src/data/models.dart"
+    ],
+    "lib/src/learning/review_projection.dart": [
+      "lib/src/learning/srs.dart"
+    ],
+    "lib/src/learning/srs.dart": [],
+    "lib/src/learning/stats.dart": [
+      "lib/src/data/models.dart"
+    ],
+    "lib/src/learning/stats_service.dart": [],
+    "lib/src/learning/word_mastery.dart": [],
+    "lib/src/sync/sync_engine.dart": [
+      "lib/src/core/ids.dart",
+      "lib/src/sync/transports/sync_transport.dart",
+      "lib/src/data/models.dart"
+    ],
+    "lib/src/sync/sync_service.dart": [
+      "lib/src/sync/transports/sync_transport.dart",
+      "lib/src/sync/transports/webdav_transport.dart",
+      "lib/src/sync/sync_engine.dart"
+    ],
+    "lib/src/ui/add_word_dialog.dart": [
+      "lib/src/ui/part_of_speech.dart",
+      "lib/src/core/ids.dart",
+      "lib/src/core/definition_parts.dart",
+      "lib/src/core/services.dart",
+      "lib/src/ui/meaning_source.dart",
+      "lib/src/data/models.dart"
+    ],
+    "lib/src/ui/app_select.dart": [],
+    "lib/src/ui/articles_screen.dart": [
+      "lib/src/ui/word_label.dart",
+      "lib/src/ui/panel_toggle_icon.dart",
+      "lib/src/ui/word_detail_screen.dart",
+      "lib/src/core/interface_preferences.dart",
+      "lib/src/learning/reading_recommender.dart",
+      "lib/src/ui/app_select.dart",
+      "lib/src/ui/workspace_components.dart",
+      "lib/src/ui/navigation_editor.dart",
+      "lib/src/ui/selection_menu.dart",
+      "lib/src/ui/article_typography.dart",
+      "lib/src/ui/usage_input_dialog.dart",
+      "lib/src/data/models.dart",
+      "lib/src/data/repositories/article_repository.dart",
+      "lib/src/core/reading_position.dart",
+      "lib/src/ui/part_of_speech.dart",
+      "lib/src/core/services.dart",
+      "lib/src/ui/article_focus.dart",
+      "lib/src/data/article_events.dart",
+      "lib/src/ui/font_settings.dart",
+      "lib/src/core/concise_gloss.dart",
+      "lib/src/core/performance_probe.dart",
+      "lib/src/ui/article_reading_text.dart",
+      "lib/src/ui/article_actions.dart"
+    ],
+    "lib/src/ui/article_actions.dart": [
+      "lib/src/core/ids.dart",
+      "lib/src/ui/word_label.dart",
+      "lib/src/ui/selection_menu.dart",
+      "lib/src/ui/add_word_dialog.dart",
+      "lib/src/core/services.dart",
+      "lib/src/core/word_forms.dart",
+      "lib/src/ui/articles_screen.dart",
+      "lib/src/data/models.dart",
+      "lib/src/data/repositories/article_repository.dart",
+      "lib/src/data/article_events.dart"
+    ],
+    "lib/src/ui/article_focus.dart": [],
+    "lib/src/ui/article_reading_text.dart": [
+      "lib/src/core/ids.dart",
+      "lib/src/ui/selection_menu.dart",
+      "lib/src/core/services.dart",
+      "lib/src/ui/article_typography.dart"
+    ],
+    "lib/src/ui/article_typography.dart": [
+      "lib/src/data/text_ranges.dart",
+      "lib/src/core/interface_preferences.dart"
+    ],
+    "lib/src/ui/dashboard_components.dart": [],
+    "lib/src/ui/data_profile_picker.dart": [
+      "lib/src/core/data_profile.dart",
+      "lib/src/app.dart",
+      "lib/src/core/services.dart"
+    ],
+    "lib/src/ui/data_screen.dart": [
+      "lib/src/ui/workspace_page.dart",
+      "lib/src/ui/markdown_export_action.dart",
+      "lib/src/import_export/markdown_importer.dart",
+      "lib/src/core/services.dart"
+    ],
+    "lib/src/ui/dialog_submit.dart": [],
+    "lib/src/ui/dictionary_mapping_dialog.dart": [
+      "lib/src/import_export/wordbook_importer.dart"
+    ],
+    "lib/src/ui/families_screen.dart": [
+      "lib/src/ui/word_label.dart",
+      "lib/src/ui/word_detail_screen.dart",
+      "lib/src/learning/word_mastery.dart",
+      "lib/src/ui/unclassified_words_screen.dart",
+      "lib/src/core/services.dart",
+      "lib/src/ui/workspace_page.dart",
+      "lib/src/ui/word_table.dart",
+      "lib/src/ui/app_select.dart",
+      "lib/src/data/models.dart",
+      "lib/src/data/family_catalog.dart"
+    ],
+    "lib/src/ui/font_settings.dart": [
+      "lib/src/core/services.dart",
+      "lib/src/core/interface_preferences.dart"
+    ],
+    "lib/src/ui/home_screen.dart": [
+      "lib/src/ui/word_label.dart",
+      "lib/src/ui/word_detail_screen.dart",
+      "lib/src/ui/learning_screen.dart",
+      "lib/src/ui/dashboard_components.dart",
+      "lib/src/core/services.dart",
+      "lib/src/ui/recent_words_screen.dart",
+      "lib/src/learning/stats.dart",
+      "lib/src/core/performance_probe.dart",
+      "lib/src/ui/workspace_components.dart",
+      "lib/src/data/models.dart",
+      "lib/src/ui/navigation_editor.dart",
+      "lib/src/ui/workspace_frame.dart",
+      "lib/src/ui/vocabulary_screen.dart",
+      "lib/src/ui/add_word_dialog.dart",
+      "lib/src/data/repositories/word_repository.dart"
+    ],
+    "lib/src/ui/interface_settings.dart": [
+      "lib/src/core/interface_preferences.dart",
+      "lib/src/ui/font_settings.dart",
+      "lib/src/core/services.dart",
+      "lib/src/ui/meaning_source.dart",
+      "lib/src/ui/search_alias_settings.dart"
+    ],
+    "lib/src/ui/learning_screen.dart": [
+      "lib/src/ui/part_of_speech.dart",
+      "lib/src/ui/word_label.dart",
+      "lib/src/core/windows_speech.dart",
+      "lib/src/ui/quiz_setup_screen.dart",
+      "lib/src/learning/stats_service.dart",
+      "lib/src/ui/word_detail_screen.dart",
+      "lib/src/ui/review_plan_screen.dart",
+      "lib/src/learning/learning_service.dart",
+      "lib/src/core/services.dart",
+      "lib/src/ui/quiz_history_screen.dart",
+      "lib/src/learning/quiz.dart",
+      "lib/src/ui/workspace_page.dart",
+      "lib/src/learning/srs.dart",
+      "lib/src/core/performance_probe.dart",
+      "lib/src/ui/study_components.dart",
+      "lib/src/data/models.dart",
+      "lib/src/ui/quiz_components.dart"
+    ],
+    "lib/src/ui/markdown_export_action.dart": [
+      "lib/src/core/services.dart",
+      "lib/src/data/models.dart"
+    ],
+    "lib/src/ui/meaning_source.dart": [
+      "lib/src/ui/part_of_speech.dart",
+      "lib/src/data/models.dart",
+      "lib/src/core/services.dart",
+      "lib/src/core/definition_parts.dart"
+    ],
+    "lib/src/ui/navigation_editor.dart": [
+      "lib/src/core/services.dart"
+    ],
+    "lib/src/ui/panel_toggle_icon.dart": [],
+    "lib/src/ui/part_of_speech.dart": [],
+    "lib/src/ui/quiz_components.dart": [
+      "lib/src/ui/part_of_speech.dart"
+    ],
+    "lib/src/ui/quiz_history_screen.dart": [
+      "lib/src/ui/word_label.dart",
+      "lib/src/ui/workspace_page.dart",
+      "lib/src/core/services.dart"
+    ],
+    "lib/src/ui/quiz_setup_screen.dart": [
+      "lib/src/ui/learning_screen.dart",
+      "lib/src/ui/workspace_page.dart",
+      "lib/src/core/services.dart",
+      "lib/src/data/models.dart"
+    ],
+    "lib/src/ui/reading_screen.dart": [
+      "lib/src/core/services.dart",
+      "lib/src/learning/reading_vocabulary.dart",
+      "lib/src/ui/workspace_page.dart",
+      "lib/src/learning/reading_recommender.dart",
+      "lib/src/ui/study_components.dart",
+      "lib/src/data/models.dart"
+    ],
+    "lib/src/ui/recent_words_screen.dart": [
+      "lib/src/ui/word_label.dart",
+      "lib/src/ui/word_detail_screen.dart",
+      "lib/src/core/services.dart",
+      "lib/src/ui/workspace_page.dart",
+      "lib/src/data/models.dart",
+      "lib/src/data/repositories/word_repository.dart"
+    ],
+    "lib/src/ui/recycle_bin_screen.dart": [
+      "lib/src/ui/word_label.dart",
+      "lib/src/ui/workspace_page.dart",
+      "lib/src/core/services.dart",
+      "lib/src/data/models.dart"
+    ],
+    "lib/src/ui/review_plan_screen.dart": [
+      "lib/src/ui/word_label.dart",
+      "lib/src/core/services.dart",
+      "lib/src/learning/srs.dart",
+      "lib/src/ui/workspace_page.dart",
+      "lib/src/ui/study_components.dart",
+      "lib/src/learning/review_projection.dart"
+    ],
+    "lib/src/ui/search_alias_settings.dart": [
+      "lib/src/core/search_query.dart",
+      "lib/src/core/services.dart"
+    ],
+    "lib/src/ui/selection_menu.dart": [],
+    "lib/src/ui/stats_screen.dart": [
+      "lib/src/ui/word_label.dart",
+      "lib/src/learning/stats_service.dart",
+      "lib/src/ui/learning_screen.dart",
+      "lib/src/ui/review_plan_screen.dart",
+      "lib/src/core/services.dart",
+      "lib/src/ui/quiz_history_screen.dart",
+      "lib/src/ui/recent_words_screen.dart",
+      "lib/src/ui/workspace_page.dart",
+      "lib/src/ui/app_select.dart",
+      "lib/src/core/performance_probe.dart",
+      "lib/src/data/models.dart",
+      "lib/src/core/reading_position.dart"
+    ],
+    "lib/src/ui/study_components.dart": [],
+    "lib/src/ui/sync_screen.dart": [
+      "lib/src/sync/sync_service.dart",
+      "lib/src/ui/workspace_page.dart",
+      "lib/src/core/services.dart"
+    ],
+    "lib/src/ui/theme_colors.dart": [],
+    "lib/src/ui/unclassified_words_screen.dart": [
+      "lib/src/ui/word_detail_screen.dart",
+      "lib/src/core/services.dart",
+      "lib/src/ui/workspace_page.dart",
+      "lib/src/ui/word_table.dart",
+      "lib/src/data/models.dart"
+    ],
+    "lib/src/ui/usage_editing_controller.dart": [],
+    "lib/src/ui/usage_input_dialog.dart": [],
+    "lib/src/ui/usage_linked_text.dart": [
+      "lib/src/core/usage_markdown.dart",
+      "lib/src/core/services.dart",
+      "lib/src/data/models.dart",
+      "lib/src/ui/article_actions.dart",
+      "lib/src/data/article_events.dart"
+    ],
+    "lib/src/ui/usage_word_links.dart": [
+      "lib/src/ui/article_actions.dart",
+      "lib/src/data/article_events.dart",
+      "lib/src/core/services.dart",
+      "lib/src/data/models.dart"
+    ],
+    "lib/src/ui/vocabulary_screen.dart": [
+      "lib/src/ui/word_label.dart",
+      "lib/src/domain/sorting/sort_service.dart",
+      "lib/src/ui/word_detail_screen.dart",
+      "lib/src/core/services.dart",
+      "lib/src/ui/recent_words_screen.dart",
+      "lib/src/ui/workspace_page.dart",
+      "lib/src/ui/word_table.dart",
+      "lib/src/core/performance_probe.dart",
+      "lib/src/data/models.dart",
+      "lib/src/domain/sorting/saved_views.dart",
+      "lib/src/core/reading_position.dart"
+    ],
+    "lib/src/ui/wordbooks_screen.dart": [
+      "lib/src/ui/word_label.dart",
+      "lib/src/ui/panel_toggle_icon.dart",
+      "lib/src/ui/dictionary_mapping_dialog.dart",
+      "lib/src/ui/word_detail_screen.dart",
+      "lib/src/core/services.dart",
+      "lib/src/ui/workspace_page.dart",
+      "lib/src/ui/word_table.dart",
+      "lib/src/ui/markdown_export_action.dart",
+      "lib/src/core/performance_probe.dart",
+      "lib/src/data/catalog_preferences.dart",
+      "lib/src/data/models.dart",
+      "lib/src/import_export/wordbook_importer.dart",
+      "lib/src/ui/navigation_editor.dart",
+      "lib/src/ui/workspace_frame.dart"
+    ],
+    "lib/src/ui/word_detail_screen.dart": [
+      "lib/src/ui/word_label.dart",
+      "lib/src/ui/panel_toggle_icon.dart",
+      "lib/src/ui/navigation_editor.dart",
+      "lib/src/ui/usage_linked_text.dart",
+      "lib/src/ui/add_word_dialog.dart",
+      "lib/src/core/ids.dart",
+      "lib/src/core/windows_speech.dart",
+      "lib/src/core/definition_parts.dart",
+      "lib/src/ui/usage_word_links.dart",
+      "lib/src/ui/workspace_page.dart",
+      "lib/src/ui/meaning_source.dart",
+      "lib/src/data/models.dart",
+      "lib/src/data/family_catalog.dart",
+      "lib/src/ui/part_of_speech.dart",
+      "lib/src/learning/word_mastery.dart",
+      "lib/src/core/services.dart",
+      "lib/src/core/word_detail_notes.dart",
+      "lib/src/core/wiki_links.dart",
+      "lib/src/ui/theme_colors.dart",
+      "lib/src/data/article_events.dart",
+      "lib/src/ui/markdown_export_action.dart",
+      "lib/src/core/performance_probe.dart",
+      "lib/src/ui/usage_editing_controller.dart",
+      "lib/src/ui/article_actions.dart"
+    ],
+    "lib/src/ui/word_label.dart": [
+      "lib/src/core/services.dart"
+    ],
+    "lib/src/ui/word_table.dart": [
+      "lib/src/ui/word_label.dart",
+      "lib/src/ui/part_of_speech.dart",
+      "lib/src/core/definition_parts.dart",
+      "lib/src/core/services.dart",
+      "lib/src/data/models.dart"
+    ],
+    "lib/src/ui/workspace_components.dart": [],
+    "lib/src/ui/workspace_frame.dart": [
+      "lib/src/ui/word_label.dart",
+      "lib/src/ui/panel_toggle_icon.dart",
+      "lib/src/ui/word_detail_screen.dart",
+      "lib/src/core/services.dart",
+      "lib/src/ui/article_focus.dart",
+      "lib/src/core/performance_probe.dart",
+      "lib/src/data/models.dart",
+      "lib/src/ui/navigation_editor.dart"
+    ],
+    "lib/src/ui/workspace_page.dart": [
+      "lib/src/ui/panel_toggle_icon.dart",
+      "lib/src/ui/study_components.dart",
+      "lib/src/ui/workspace_components.dart",
+      "lib/src/ui/navigation_editor.dart",
+      "lib/src/ui/theme_colors.dart"
+    ],
+    "lib/src/sync/transports/directory_transport.dart": [
+      "lib/src/sync/transports/sync_transport.dart"
+    ],
+    "lib/src/sync/transports/sync_transport.dart": [],
+    "lib/src/sync/transports/webdav_transport.dart": [
+      "lib/src/sync/transports/sync_transport.dart"
+    ],
+    "lib/src/domain/search/search_service.dart": [],
+    "lib/src/domain/sorting/saved_views.dart": [],
+    "lib/src/domain/sorting/sort_service.dart": [
+      "lib/src/data/models.dart"
+    ],
+    "lib/src/data/repositories/article_formatting_repository.dart": [
+      "lib/src/core/ids.dart",
+      "lib/src/data/article_events.dart",
+      "lib/src/core/interface_preferences.dart"
+    ],
+    "lib/src/data/repositories/article_links_repository.dart": [
+      "lib/src/core/ids.dart",
+      "lib/src/core/word_detail_notes.dart",
+      "lib/src/data/text_ranges.dart",
+      "lib/src/data/article_events.dart"
+    ],
+    "lib/src/data/repositories/article_repository.dart": [
+      "lib/src/data/text_ranges.dart",
+      "lib/src/core/ids.dart",
+      "lib/src/data/article_events.dart"
+    ],
+    "lib/src/data/repositories/catalog_folder_repository.dart": [
+      "lib/src/core/ids.dart"
+    ],
+    "lib/src/data/repositories/relation_repository.dart": [
+      "lib/src/data/text_ranges.dart",
+      "lib/src/core/ids.dart",
+      "lib/src/data/models.dart",
+      "lib/src/sync/sync_engine.dart",
+      "lib/src/data/article_events.dart"
+    ],
+    "lib/src/data/repositories/study_repository.dart": [
+      "lib/src/core/ids.dart",
+      "lib/src/data/models.dart",
+      "lib/src/sync/sync_engine.dart"
+    ],
+    "lib/src/data/repositories/usage_word_links_repository.dart": [
+      "lib/src/data/article_events.dart",
+      "lib/src/data/repositories/word_repository.dart"
+    ],
+    "lib/src/data/repositories/wordbook_repository.dart": [
+      "lib/src/core/ids.dart",
+      "lib/src/data/models.dart",
+      "lib/src/data/repositories/word_repository.dart",
+      "lib/src/sync/sync_engine.dart"
+    ],
+    "lib/src/data/repositories/word_repository.dart": [
+      "lib/src/data/text_ranges.dart",
+      "lib/src/core/ids.dart",
+      "lib/src/core/search_query.dart",
+      "lib/src/core/word_forms.dart",
+      "lib/src/core/wiki_links.dart",
+      "lib/src/data/models.dart",
+      "lib/src/sync/sync_engine.dart",
+      "lib/src/data/article_events.dart"
+    ]
+  }
+}
