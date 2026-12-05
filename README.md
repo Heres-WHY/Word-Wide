@@ -6,8 +6,8 @@
 
 ## 快速体验
 
-- [观看或下载作品演示视频](https://github.com/IDeal1st-hub/Word-Wide/releases/download/v1.0.0/Word-Wide-Demo.mp4)
-- [下载 Windows 软件](https://github.com/IDeal1st-hub/Word-Wide/releases/download/v1.0.0/Word-Wide-Windows-x64.zip)
+- [观看或下载作品演示视频](https://github.com/Heres-WHY/Word-Wide/releases/download/v1.0.0/Word-Wide-Demo.mp4)
+- [下载 Windows 软件](https://github.com/Heres-WHY/Word-Wide/releases/download/v1.0.0/Word-Wide-Windows-x64.zip)
 
   
 ## 1. 项目简介
